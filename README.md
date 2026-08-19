@@ -115,6 +115,36 @@ export TOOLATHLON_OPENAI_BASE_URL="https://your-custom-endpoint.com" # e.g. "htt
 
 This will use our **unified** model provider (more details in `utils/api_model/model_provider.py`). You can also use any model deployed on your own machine, like via [vLLM](https://github.com/vllm-project/vllm) or [SGLang](https://github.com/sgl-project/sglang), in that case you do not need to set the api key.
 
+The evaluated agent can also select an endpoint explicitly with
+`--provider openrouter`, `--provider sglang`, or `--provider iai`:
+
+```bash
+# OpenRouter
+export OPENROUTER_API_KEY="..."
+export OPENROUTER_BASE_URL="https://openrouter.ai/api/v1"  # optional
+
+# SGLang through the host-side Phoenix sidecar
+export SGLANG_BASE_URL="http://127.0.0.1:22000/v1"
+export SGLANG_API_KEY="sglang-sidecar"                     # optional
+
+# IAI through the host-side OpenAI-compatible sidecar
+export IAI_BASE_URL="http://127.0.0.1:19600/v1"
+export IAI_API_KEY="iai-sidecar"                           # optional
+```
+
+For the Phoenix/IAI setup, copy `.env.example` to `.env`, fill in
+`PHOENIX_EVAL_TOKEN`, and manage the included sidecars with:
+
+```bash
+./start_phoenix_model_sidecars.sh start
+./start_phoenix_model_sidecars.sh status
+./start_phoenix_model_sidecars.sh stop
+```
+
+Set `SGLANG_UPSTREAM_ORIGIN` and `SANDBOX_TRAJECTORY_ID` before `start` to
+enable the SGLang proxy. Containerized runners use host networking and pass
+the provider-specific URL/key variables into the evaluated-agent container.
+
 
 (Optional) We also provide some preconfigured options for you in `configs/global_configs.py` to manage all LLM APIs. You may open this file and fill in the api keys in it, and specify which provider you want to use later.
 You can find details about model providers in `utils/api_model/model_provider.py`.

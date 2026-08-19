@@ -183,6 +183,16 @@ except Exception as e:
 
 echo "Using container runtime: $CONTAINER_RUNTIME"
 
+if ! command -v "$CONTAINER_RUNTIME" >/dev/null 2>&1; then
+    if [ "$CONTAINER_RUNTIME" != "docker" ] && command -v docker >/dev/null 2>&1; then
+        echo "Configured runtime '$CONTAINER_RUNTIME' is unavailable; falling back to docker"
+        CONTAINER_RUNTIME="docker"
+    else
+        echo "Error: container runtime '$CONTAINER_RUNTIME' is not installed" >&2
+        exit 1
+    fi
+fi
+
 # Read instance_prefix from ports_config.yaml
 INSTANCE_PREFIX=$(uv run python -c "
 import sys
@@ -227,15 +237,15 @@ case "$host_loop_backend" in
 esac
 
 if [ "$USE_UNIFIED_MODEL_ENV" = true ]; then
-    if [ ! -z "${TOOLATHLON_OPENAI_BASE_URL+x}" ]; then
-        EXTRA_ENV_ARGS+=("-e" "TOOLATHLON_OPENAI_BASE_URL")
-        echo "Detected host TOOLATHLON_OPENAI_BASE_URL, will pass into container"
-    fi
-
-    if [ ! -z "${TOOLATHLON_OPENAI_API_KEY+x}" ]; then
-        EXTRA_ENV_ARGS+=("-e" "TOOLATHLON_OPENAI_API_KEY")
-        echo "Detected host TOOLATHLON_OPENAI_API_KEY, will pass into container"
-    fi
+    for model_env in \
+        TOOLATHLON_OPENAI_BASE_URL TOOLATHLON_OPENAI_API_KEY \
+        OPENROUTER_BASE_URL OPENROUTER_API_KEY \
+        SGLANG_BASE_URL SGLANG_API_KEY IAI_BASE_URL IAI_API_KEY; do
+        if [ -n "${!model_env+x}" ]; then
+            EXTRA_ENV_ARGS+=("-e" "$model_env")
+            echo "Detected host $model_env, will pass into container"
+        fi
+    done
 else
     echo "Skipping TOOLATHLON_OPENAI_* passthrough for Claude SDK host loop"
 fi

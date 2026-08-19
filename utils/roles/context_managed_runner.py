@@ -202,7 +202,7 @@ class ContextManagedRunner(Runner):
         context["_session_id"] = session_id
         context["_history_dir"] = str(history_dir)
         context["_context_meta"] = metadata
-        context["_context_limit"] = context.get("_context_limit", 128000)
+        context["_context_limit"] = context.get("_context_limit") or 256000
         
         return context
 
@@ -248,9 +248,8 @@ class ContextManagedRunner(Runner):
                     if context_limit_found:
                         break
             
-            # # If not found, set to default
-            # if not context_limit_found:
-            #     ctx["_context_limit"] = 128000
+            if not context_limit_found:
+                ctx["_context_limit"] = 256000
         # print("Model:", model_name, "context window", ctx["_context_limit"])
 
         # Get server conversation tracker and previous response id

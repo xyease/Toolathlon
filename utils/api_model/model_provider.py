@@ -1242,14 +1242,45 @@ class CustomModelProviderLocalVLLM(ModelProvider):
 
 class CustomModelProviderOpenRouter(ModelProvider):
     def get_model(self, model_name: str | None, debug: bool = True, short_model_name: str | None = None) -> Model:
+        import os
         client = AsyncOpenAI(
-            api_key=global_configs.openrouter_key,
-            base_url="https://openrouter.ai/api/v1",
+            api_key=os.getenv("OPENROUTER_API_KEY") or global_configs.openrouter_key,
+            base_url=os.getenv("OPENROUTER_BASE_URL", "https://openrouter.ai/api/v1"),
         )
         return OpenAIChatCompletionsModelWithRetry(model=model_name, 
                                                    openai_client=client,
                                                    debug=debug,
                                                    short_model_name=short_model_name)
+
+class CustomModelProviderSGLang(ModelProvider):
+    """OpenAI-compatible SGLang endpoint, including the Phoenix sidecar."""
+
+    def get_model(self, model_name: str | None, debug: bool = True, short_model_name: str | None = None) -> Model:
+        import os
+        base_url = os.getenv("SGLANG_BASE_URL", "http://127.0.0.1:22000/v1")
+        api_key = os.getenv("SGLANG_API_KEY", "sglang-sidecar")
+        client = AsyncOpenAI(api_key=api_key, base_url=base_url)
+        return OpenAIChatCompletionsModelWithRetry(
+            model=model_name,
+            openai_client=client,
+            debug=debug,
+            short_model_name=short_model_name,
+        )
+
+class CustomModelProviderIAI(ModelProvider):
+    """OpenAI-compatible IAI endpoint, normally backed by a local sidecar."""
+
+    def get_model(self, model_name: str | None, debug: bool = True, short_model_name: str | None = None) -> Model:
+        import os
+        base_url = os.getenv("IAI_BASE_URL", "http://127.0.0.1:19600/v1")
+        api_key = os.getenv("IAI_API_KEY", "iai-sidecar")
+        client = AsyncOpenAI(api_key=api_key, base_url=base_url)
+        return OpenAIChatCompletionsModelWithRetry(
+            model=model_name,
+            openai_client=client,
+            debug=debug,
+            short_model_name=short_model_name,
+        )
 
 class CustomModelProviderQwenOfficial(ModelProvider):
     def get_model(self, model_name: str | None, debug: bool = True, short_model_name: str | None = None) -> Model:
@@ -1345,6 +1376,8 @@ model_provider_mapping = {
     "anthropic": CustomModelProviderAnthropic,
     "local_vllm": CustomModelProviderLocalVLLM,
     "openrouter": CustomModelProviderOpenRouter,
+    "sglang": CustomModelProviderSGLang,
+    "iai": CustomModelProviderIAI,
     "qwen_official": CustomModelProviderQwenOfficial,
     "kimi_official": CustomModelProviderKimiOfficial,
     "deepseek_official": CustomModelProviderDeepSeekOfficial,
@@ -1638,13 +1671,16 @@ def calculate_cost(model_name, input_tokens, output_tokens):
     
     return input_cost, output_cost, total_cost
 
+DEFAULT_CONTEXT_WINDOW = 256000
+
+
 def get_context_window(model_name, context_window = None):
-    # For local VLLM models, assume a reasonable default context window
+    # Use the caller override or registered model value when available.
     if context_window is not None:
         # if this model has a specific context window, return it
         return context_window
     
     if model_name not in API_MAPPINGS:
-        return 1000000  # Default context window for local models
+        return DEFAULT_CONTEXT_WINDOW
     
     return API_MAPPINGS[model_name]['context_window']

@@ -90,6 +90,18 @@ except Exception as e:
 
 echo "Using container runtime: $CONTAINER_RUNTIME"
 
+# The optional local config may be absent or may name a runtime that is not
+# installed on this host. Prefer the available Docker CLI in that case.
+if ! command -v "$CONTAINER_RUNTIME" >/dev/null 2>&1; then
+    if [ "$CONTAINER_RUNTIME" != "docker" ] && command -v docker >/dev/null 2>&1; then
+        echo "Configured runtime '$CONTAINER_RUNTIME' is unavailable; falling back to docker"
+        CONTAINER_RUNTIME="docker"
+    else
+        echo "Error: container runtime '$CONTAINER_RUNTIME' is not installed" >&2
+        exit 1
+    fi
+fi
+
 # Read instance_prefix from ports_config.yaml
 INSTANCE_PREFIX=$(uv run python -c "
 import sys
@@ -125,17 +137,18 @@ CONTAINER_NAME="${INSTANCE_PREFIX}toolathlon-${SAFE_TASK_NAME}-${TIMESTAMP}"
 
 echo "Container name: $CONTAINER_NAME"
 
-# --- BEGIN: Detect and propagate TOOLATHLON_OPENAI env vars from host to container ---
+# Pass model-provider settings to the evaluated-agent container. With host
+# networking, sidecar URLs can use 127.0.0.1 just like a host-side run.
 EXTRA_ENV_ARGS=()
-if [ ! -z "${TOOLATHLON_OPENAI_BASE_URL+x}" ]; then
-    EXTRA_ENV_ARGS+=("-e" "TOOLATHLON_OPENAI_BASE_URL")
-    echo "Detected host TOOLATHLON_OPENAI_BASE_URL, will pass into container"
-fi
-
-if [ ! -z "${TOOLATHLON_OPENAI_API_KEY+x}" ]; then
-    EXTRA_ENV_ARGS+=("-e" "TOOLATHLON_OPENAI_API_KEY")
-    echo "Detected host TOOLATHLON_OPENAI_API_KEY, will pass into container"
-fi
+for model_env in \
+    TOOLATHLON_OPENAI_BASE_URL TOOLATHLON_OPENAI_API_KEY \
+    OPENROUTER_BASE_URL OPENROUTER_API_KEY \
+    SGLANG_BASE_URL SGLANG_API_KEY IAI_BASE_URL IAI_API_KEY; do
+    if [ -n "${!model_env+x}" ]; then
+        EXTRA_ENV_ARGS+=("-e" "$model_env")
+        echo "Detected host $model_env, will pass into container"
+    fi
+done
 
 # Detect TOOLATHLON_MODEL_PARAMS_FILE - will copy file and set container path later
 HOST_MODEL_PARAMS_FILE=""
@@ -147,7 +160,6 @@ if [ ! -z "${TOOLATHLON_MODEL_PARAMS_FILE+x}" ] && [ -f "${TOOLATHLON_MODEL_PARA
     echo "Detected host TOOLATHLON_MODEL_PARAMS_FILE: ${HOST_MODEL_PARAMS_FILE}"
     echo "Will copy to container as: ${CONTAINER_MODEL_PARAMS_FILE}"
 fi
-# --- END: Detect and propagate TOOLATHLON_OPENAI env vars ---
 
 # Private host-side state used only by phased mode.  Initialize these before
 # installing the trap so cleanup is safe on every early-exit path.

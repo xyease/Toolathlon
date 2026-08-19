@@ -11,7 +11,7 @@ async def on_check_context_status_invoke(context: RunContextWrapper, params_str:
         
         meta = ctx.get("_context_meta", {})
         session_id = ctx.get("_session_id", "unknown")
-        context_limit = ctx.get("_context_limit", 128000)
+        context_limit = ctx.get("_context_limit") or 256000
         
         # Use the latest request usage for the current sequence length
         total_tokens = 0
