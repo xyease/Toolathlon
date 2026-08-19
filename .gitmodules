@@ -1,0 +1,9 @@
+[submodule "third_party/mcp-bench"]
+	path = third_party/mcp-bench
+	url = https://github.com/Accenture/mcp-bench.git
+[submodule "third_party/mcp-atlas"]
+	path = third_party/mcp-atlas
+	url = https://github.com/scaleapi/mcp-atlas.git
+[submodule "third_party/mcpmark"]
+	path = third_party/mcpmark
+	url = https://github.com/eval-sys/mcpmark.git

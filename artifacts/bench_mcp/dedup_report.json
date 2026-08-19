@@ -1,0 +1,88 @@
+{
+  "original_count": 72,
+  "deduplicated_count": 62,
+  "removed_count": 10,
+  "groups": [
+    {
+      "canonical": "context7",
+      "keep": "mcp-atlas:context7",
+      "drop": [
+        "mcp-bench:Context7"
+      ],
+      "reason": "Same Context7 service; Atlas pins @upstash/context7-mcp@1.0.14."
+    },
+    {
+      "canonical": "filesystem",
+      "keep": "mcp-atlas:filesystem",
+      "drop": [
+        "mcpmark:filesystem"
+      ],
+      "reason": "Same official filesystem server; Atlas pins the newer 2026.7.10 package."
+    },
+    {
+      "canonical": "github",
+      "keep": "mcpmark:github",
+      "drop": [
+        "mcp-atlas:github"
+      ],
+      "reason": "Same GitHub domain; keep official github-mcp-server:v0.15.0 instead of an unpinned fork URL."
+    },
+    {
+      "canonical": "google-maps",
+      "keep": "mcp-atlas:google-maps",
+      "drop": [
+        "mcp-bench:Google Maps"
+      ],
+      "reason": "Same Google Maps MCP lineage; Atlas pins the directly installable 0.6.2 package."
+    },
+    {
+      "canonical": "met-museum",
+      "keep": "mcp-atlas:met-museum",
+      "drop": [
+        "mcp-bench:Metropolitan Museum"
+      ],
+      "reason": "Same Metropolitan Museum service; Atlas pins metmuseum-mcp@0.9.2."
+    },
+    {
+      "canonical": "national-parks",
+      "keep": "mcp-atlas:national-parks",
+      "drop": [
+        "mcp-bench:National Parks"
+      ],
+      "reason": "Same National Parks server; Atlas pins mcp-server-nationalparks@1.0.1."
+    },
+    {
+      "canonical": "notion",
+      "keep": "mcpmark:notion",
+      "drop": [
+        "mcp-atlas:notion"
+      ],
+      "reason": "Same official Notion server; keep newer pinned 1.9.1 over 1.8.1."
+    },
+    {
+      "canonical": "playwright",
+      "keep": "mcpmark:playwright",
+      "drop": [
+        "mcpmark:playwright_webarena"
+      ],
+      "reason": "Registry launch commands and package versions are identical; WebArena is an environment label."
+    },
+    {
+      "canonical": "weather-data",
+      "keep": "mcp-atlas:weather-data",
+      "drop": [
+        "mcp-bench:Weather Data"
+      ],
+      "reason": "Same weather-mcp-server lineage; Atlas provides the upstream Git URL."
+    },
+    {
+      "canonical": "wikipedia",
+      "keep": "mcp-atlas:wikipedia",
+      "drop": [
+        "mcp-bench:Wikipedia"
+      ],
+      "reason": "Same wikipedia-mcp implementation; Atlas explicitly pins 2.0.1."
+    }
+  ],
+  "caveat": "Different versions may expose schema differences; retain the original registry for schema-diff experiments."
+}

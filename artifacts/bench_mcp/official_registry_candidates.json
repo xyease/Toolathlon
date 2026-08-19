@@ -1,0 +1,3276 @@
+{
+  "schema_version": 1,
+  "source": "official-mcp-registry",
+  "collected_at": "2026-08-18T11:28:03.831557+00:00",
+  "warning": "Discovery candidates only; manually verify identity, trust, schema, credentials, and sandboxing before deployment.",
+  "capabilities": {
+    "12306": {
+      "query": "12306",
+      "hit_count": 1,
+      "top_candidates": [
+        {
+          "name": "io.github.drfccv/mcp-server-12306",
+          "version": "0.3.1",
+          "description": "An MCP server that provides 12306 ticket query",
+          "packages": [
+            {
+              "registryType": "pypi",
+              "identifier": "mcp-server-12306",
+              "version": "0.3.1",
+              "transport": {
+                "type": "stdio"
+              }
+            }
+          ],
+          "remotes": []
+        }
+      ]
+    },
+    "arxiv-latex-mcp": {
+      "query": "arxiv",
+      "hit_count": 8,
+      "top_candidates": [
+        {
+          "name": "io.github.pipeworx-io/arxiv",
+          "version": "0.1.0",
+          "description": "arXiv MCP — preprint server search (free, no auth)",
+          "packages": [],
+          "remotes": [
+            {
+              "type": "streamable-http",
+              "url": "https://gateway.pipeworx.io/arxiv/mcp"
+            }
+          ]
+        },
+        {
+          "name": "io.github.iowarp/arxiv-mcp",
+          "version": "2.2.3",
+          "description": "ArXiv MCP server implementation using Model Context Protocol",
+          "packages": [
+            {
+              "registryType": "pypi",
+              "identifier": "clio-kit",
+              "version": "2.2.3",
+              "transport": {
+                "type": "stdio"
+              }
+            }
+          ],
+          "remotes": []
+        },
+        {
+          "name": "io.github.guptaprakhariitr/arxiv-mcp",
+          "version": "0.1.1",
+          "description": "ArXiv preprint search, daily category digest, and author-collaborator graph.",
+          "packages": [],
+          "remotes": [
+            {
+              "type": "streamable-http",
+              "url": "https://arxiv-mcp.atlasword.workers.dev/mcp"
+            }
+          ]
+        },
+        {
+          "name": "io.github.cyanheads/arxiv-mcp-server",
+          "version": "1.5.0",
+          "description": "Search arXiv, fetch paper metadata, and read full-text content.",
+          "packages": [
+            {
+              "registryType": "npm",
+              "registryBaseUrl": "https://registry.npmjs.org",
+              "identifier": "@cyanheads/arxiv-mcp-server",
+              "version": "1.5.0",
+              "runtimeHint": "bun",
+              "transport": {
+                "type": "stdio"
+              },
+              "packageArguments": [
+                {
+                  "value": "run",
+                  "type": "positional"
+                },
+                {
+                  "value": "start:stdio",
+                  "type": "positional"
+                }
+              ],
+              "environmentVariables": [
+                {
+                  "description": "arXiv API base URL.",
+                  "format": "string",
+                  "default": "https://export.arxiv.org/api",
+                  "name": "ARXIV_API_BASE_URL"
+                },
+                {
+                  "description": "Minimum delay between arXiv API requests (ms).",
+                  "format": "string",
+                  "default": "3000",
+                  "name": "ARXIV_REQUEST_DELAY_MS"
+                },
+                {
+                  "description": "Timeout for paper body fetches — HTML renders and PDF downloads (ms).",
+                  "format": "string",
+                  "default": "30000",
+                  "name": "ARXIV_CONTENT_TIMEOUT_MS"
+                },
+                {
+                  "description": "Timeout for API search/metadata requests (ms).",
+                  "format": "string",
+                  "default": "15000",
+                  "name": "ARXIV_API_TIMEOUT_MS"
+                },
+                {
+                  "description": "Sets the minimum log level for output (e.g., 'debug', 'info', 'warn').",
+                  "format": "string",
+                  "default": "info",
+                  "name": "MCP_LOG_LEVEL"
+                }
+              ]
+            },
+            {
+              "registryType": "npm",
+              "registryBaseUrl": "https://registry.npmjs.org",
+              "identifier": "@cyanheads/arxiv-mcp-server",
+              "version": "1.5.0",
+              "runtimeHint": "bun",
+              "transport": {
+                "type": "streamable-http",
+                "url": "http://localhost:3010/mcp"
+              },
+              "packageArguments": [
+                {
+                  "value": "run",
+                  "type": "positional"
+                },
+                {
+                  "value": "start:http",
+                  "type": "positional"
+                }
+              ],
+              "environmentVariables": [
+                {
+                  "description": "arXiv API base URL.",
+                  "format": "string",
+                  "default": "https://export.arxiv.org/api",
+                  "name": "ARXIV_API_BASE_URL"
+                },
+                {
+                  "description": "Minimum delay between arXiv API requests (ms).",
+                  "format": "string",
+                  "default": "3000",
+                  "name": "ARXIV_REQUEST_DELAY_MS"
+                },
+                {
+                  "description": "Timeout for paper body fetches — HTML renders and PDF downloads (ms).",
+                  "format": "string",
+                  "default": "30000",
+                  "name": "ARXIV_CONTENT_TIMEOUT_MS"
+                },
+                {
+                  "description": "Timeout for API search/metadata requests (ms).",
+                  "format": "string",
+                  "default": "15000",
+                  "name": "ARXIV_API_TIMEOUT_MS"
+                },
+                {
+                  "description": "The hostname for the HTTP server.",
+                  "format": "string",
+                  "default": "127.0.0.1",
+                  "name": "MCP_HTTP_HOST"
+                },
+                {
+                  "description": "The port to run the HTTP server on.",
+                  "format": "string",
+                  "default": "3010",
+                  "name": "MCP_HTTP_PORT"
+                },
+                {
+                  "description": "The endpoint path for the MCP server.",
+                  "format": "string",
+                  "default": "/mcp",
+                  "name": "MCP_HTTP_ENDPOINT_PATH"
+                },
+                {
+                  "description": "Authentication mode to use: 'none', 'jwt', or 'oauth'.",
+                  "format": "string",
+                  "default": "none",
+                  "name": "MCP_AUTH_MODE"
+                },
+                {
+                  "description": "Sets the minimum log level for output (e.g., 'debug', 'info', 'warn').",
+                  "format": "string",
+                  "default": "info",
+                  "name": "MCP_LOG_LEVEL"
+                }
+              ]
+            }
+          ],
+          "remotes": [
+            {
+              "type": "streamable-http",
+              "url": "https://arxiv.caseyjhand.com/mcp"
+            }
+          ]
+        },
+        {
+          "name": "io.github.blazickjp/arxiv-mcp-server",
+          "version": "0.6.3",
+          "description": "Search arXiv papers, download full text, semantic search, citation graphs, and alerts via MCP.",
+          "packages": [
+            {
+              "registryType": "pypi",
+              "registryBaseUrl": "https://pypi.org",
+              "identifier": "arxiv-mcp-server",
+              "version": "0.6.3",
+              "runtimeHint": "uvx",
+              "transport": {
+                "type": "stdio"
+              },
+              "runtimeArguments": [
+                {
+                  "value": "arxiv-mcp-server",
+                  "type": "positional"
+                }
+              ],
+              "packageArguments": [
+                {
+                  "description": "Directory for storing downloaded papers. Defaults to ~/.arxiv-mcp-server/papers.",
+                  "value": "${ARXIV_STORAGE_PATH}",
+                  "type": "named",
+                  "name": "--storage-path"
+                }
+              ],
+              "environmentVariables": [
+                {
+                  "description": "Optional path for storing downloaded papers locally.",
+                  "name": "ARXIV_STORAGE_PATH"
+                }
+              ]
+            }
+          ],
+          "remotes": []
+        }
+      ]
+    },
+    "arxiv_local": {
+      "query": "arxiv",
+      "hit_count": 8,
+      "top_candidates": [
+        {
+          "name": "io.github.wjgoarxiv/vmd-hydrate-mcp",
+          "version": "0.2.0",
+          "description": "Drive VMD for GROMACS/LAMMPS analysis + clathrate-hydrate cage science (needs a local VMD)",
+          "packages": [
+            {
+              "registryType": "pypi",
+              "identifier": "vmd-hydrate-mcp",
+              "version": "0.2.0",
+              "transport": {
+                "type": "stdio"
+              }
+            }
+          ],
+          "remotes": []
+        },
+        {
+          "name": "io.github.pipeworx-io/arxiv",
+          "version": "0.1.0",
+          "description": "arXiv MCP — preprint server search (free, no auth)",
+          "packages": [],
+          "remotes": [
+            {
+              "type": "streamable-http",
+              "url": "https://gateway.pipeworx.io/arxiv/mcp"
+            }
+          ]
+        },
+        {
+          "name": "io.github.iowarp/arxiv-mcp",
+          "version": "2.2.3",
+          "description": "ArXiv MCP server implementation using Model Context Protocol",
+          "packages": [
+            {
+              "registryType": "pypi",
+              "identifier": "clio-kit",
+              "version": "2.2.3",
+              "transport": {
+                "type": "stdio"
+              }
+            }
+          ],
+          "remotes": []
+        },
+        {
+          "name": "io.github.guptaprakhariitr/arxiv-mcp",
+          "version": "0.1.1",
+          "description": "ArXiv preprint search, daily category digest, and author-collaborator graph.",
+          "packages": [],
+          "remotes": [
+            {
+              "type": "streamable-http",
+              "url": "https://arxiv-mcp.atlasword.workers.dev/mcp"
+            }
+          ]
+        },
+        {
+          "name": "io.github.cyanheads/arxiv-mcp-server",
+          "version": "1.5.0",
+          "description": "Search arXiv, fetch paper metadata, and read full-text content.",
+          "packages": [
+            {
+              "registryType": "npm",
+              "registryBaseUrl": "https://registry.npmjs.org",
+              "identifier": "@cyanheads/arxiv-mcp-server",
+              "version": "1.5.0",
+              "runtimeHint": "bun",
+              "transport": {
+                "type": "stdio"
+              },
+              "packageArguments": [
+                {
+                  "value": "run",
+                  "type": "positional"
+                },
+                {
+                  "value": "start:stdio",
+                  "type": "positional"
+                }
+              ],
+              "environmentVariables": [
+                {
+                  "description": "arXiv API base URL.",
+                  "format": "string",
+                  "default": "https://export.arxiv.org/api",
+                  "name": "ARXIV_API_BASE_URL"
+                },
+                {
+                  "description": "Minimum delay between arXiv API requests (ms).",
+                  "format": "string",
+                  "default": "3000",
+                  "name": "ARXIV_REQUEST_DELAY_MS"
+                },
+                {
+                  "description": "Timeout for paper body fetches — HTML renders and PDF downloads (ms).",
+                  "format": "string",
+                  "default": "30000",
+                  "name": "ARXIV_CONTENT_TIMEOUT_MS"
+                },
+                {
+                  "description": "Timeout for API search/metadata requests (ms).",
+                  "format": "string",
+                  "default": "15000",
+                  "name": "ARXIV_API_TIMEOUT_MS"
+                },
+                {
+                  "description": "Sets the minimum log level for output (e.g., 'debug', 'info', 'warn').",
+                  "format": "string",
+                  "default": "info",
+                  "name": "MCP_LOG_LEVEL"
+                }
+              ]
+            },
+            {
+              "registryType": "npm",
+              "registryBaseUrl": "https://registry.npmjs.org",
+              "identifier": "@cyanheads/arxiv-mcp-server",
+              "version": "1.5.0",
+              "runtimeHint": "bun",
+              "transport": {
+                "type": "streamable-http",
+                "url": "http://localhost:3010/mcp"
+              },
+              "packageArguments": [
+                {
+                  "value": "run",
+                  "type": "positional"
+                },
+                {
+                  "value": "start:http",
+                  "type": "positional"
+                }
+              ],
+              "environmentVariables": [
+                {
+                  "description": "arXiv API base URL.",
+                  "format": "string",
+                  "default": "https://export.arxiv.org/api",
+                  "name": "ARXIV_API_BASE_URL"
+                },
+                {
+                  "description": "Minimum delay between arXiv API requests (ms).",
+                  "format": "string",
+                  "default": "3000",
+                  "name": "ARXIV_REQUEST_DELAY_MS"
+                },
+                {
+                  "description": "Timeout for paper body fetches — HTML renders and PDF downloads (ms).",
+                  "format": "string",
+                  "default": "30000",
+                  "name": "ARXIV_CONTENT_TIMEOUT_MS"
+                },
+                {
+                  "description": "Timeout for API search/metadata requests (ms).",
+                  "format": "string",
+                  "default": "15000",
+                  "name": "ARXIV_API_TIMEOUT_MS"
+                },
+                {
+                  "description": "The hostname for the HTTP server.",
+                  "format": "string",
+                  "default": "127.0.0.1",
+                  "name": "MCP_HTTP_HOST"
+                },
+                {
+                  "description": "The port to run the HTTP server on.",
+                  "format": "string",
+                  "default": "3010",
+                  "name": "MCP_HTTP_PORT"
+                },
+                {
+                  "description": "The endpoint path for the MCP server.",
+                  "format": "string",
+                  "default": "/mcp",
+                  "name": "MCP_HTTP_ENDPOINT_PATH"
+                },
+                {
+                  "description": "Authentication mode to use: 'none', 'jwt', or 'oauth'.",
+                  "format": "string",
+                  "default": "none",
+                  "name": "MCP_AUTH_MODE"
+                },
+                {
+                  "description": "Sets the minimum log level for output (e.g., 'debug', 'info', 'warn').",
+                  "format": "string",
+                  "default": "info",
+                  "name": "MCP_LOG_LEVEL"
+                }
+              ]
+            }
+          ],
+          "remotes": [
+            {
+              "type": "streamable-http",
+              "url": "https://arxiv.caseyjhand.com/mcp"
+            }
+          ]
+        }
+      ]
+    },
+    "canvas": {
+      "query": "canvas",
+      "hit_count": 14,
+      "top_candidates": [
+        {
+          "name": "io.mcpcentral/jsoncanvas",
+          "version": "0.1.0",
+          "description": "Create, validate, edit, export (markdown/svg/png/mermaid), and search JSON Canvas files.",
+          "packages": [],
+          "remotes": [
+            {
+              "type": "streamable-http",
+              "url": "https://jsoncanvas.mcpcentral.io/mcp",
+              "headers": [
+                {
+                  "description": "Bearer token from the MCPCentral gateway (Microsoft Entra OAuth at login.mcpcentral.io). Canvases are stored per authenticated user.",
+                  "name": "Authorization"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "name": "io.github.vishalsachdev/canvas-mcp",
+          "version": "1.10.0",
+          "description": "Canvas LMS integration for students and educators with FERPA-compliant analytics and workflows",
+          "packages": [
+            {
+              "registryType": "pypi",
+              "identifier": "canvas-mcp",
+              "version": "1.10.0",
+              "transport": {
+                "type": "stdio"
+              }
+            }
+          ],
+          "remotes": []
+        },
+        {
+          "name": "io.github.uiNerd16/aicanvas",
+          "version": "0.2.3",
+          "description": "Browse and install 75+ free animated, shadcn-compatible React components from AI Canvas.",
+          "packages": [
+            {
+              "registryType": "npm",
+              "registryBaseUrl": "https://registry.npmjs.org",
+              "identifier": "@aicanvas/mcp",
+              "version": "0.2.3",
+              "transport": {
+                "type": "stdio"
+              }
+            }
+          ],
+          "remotes": []
+        },
+        {
+          "name": "io.github.mechreaper007x/clipacanvas",
+          "version": "1.0.2",
+          "description": "Render HTML, CSS, SVG, and Canvas animations to MP4 locally via Playwright/Chromium and FFmpeg.",
+          "packages": [
+            {
+              "registryType": "pypi",
+              "identifier": "clipacanvas-mcp",
+              "version": "1.0.2",
+              "transport": {
+                "type": "stdio"
+              }
+            }
+          ],
+          "remotes": []
+        },
+        {
+          "name": "io.github.gluip/chart-canvas",
+          "version": "0.3.2",
+          "description": "Create interactive visualizations and query data sources (SQLite, CSV, Parquet, JSON)",
+          "packages": [
+            {
+              "registryType": "npm",
+              "identifier": "@gluip/chart-canvas-mcp",
+              "version": "0.3.2",
+              "transport": {
+                "type": "stdio"
+              }
+            }
+          ],
+          "remotes": []
+        }
+      ]
+    },
+    "emails": {
+      "query": "emails",
+      "hit_count": 2,
+      "top_candidates": [
+        {
+          "name": "com.mcpemails/emails",
+          "version": "1.0.3",
+          "description": "Read, search, send, organize, draft and schedule email across your inboxes from any MCP client.",
+          "packages": [],
+          "remotes": [
+            {
+              "type": "streamable-http",
+              "url": "https://mcpemails.com/api/mcp"
+            }
+          ]
+        },
+        {
+          "name": "io.github.reviewmyemails/prediction-market-mcp",
+          "version": "1.0.1",
+          "description": "Real-time Polymarket and Kalshi data, cross-platform arb detection, strategy signals",
+          "packages": [
+            {
+              "registryType": "npm",
+              "identifier": "prediction-market-mcp",
+              "version": "1.0.1",
+              "transport": {
+                "type": "stdio"
+              },
+              "environmentVariables": [
+                {
+                  "description": "RapidAPI key for Prediction Market Data API (get free at rapidapi.com/illgottengainsss/api/prediction-market-data)",
+                  "isRequired": true,
+                  "format": "string",
+                  "isSecret": true,
+                  "name": "RAPIDAPI_KEY"
+                }
+              ]
+            }
+          ],
+          "remotes": []
+        }
+      ]
+    },
+    "excel": {
+      "query": "excel",
+      "hit_count": 7,
+      "top_candidates": [
+        {
+          "name": "io.github.wesseltl/excel-mcp",
+          "version": "0.1.2",
+          "description": "Read real, messy Excel files from an agent: multiple sheets, title rows, merged cells.",
+          "packages": [
+            {
+              "registryType": "pypi",
+              "identifier": "excel-agent-mcp",
+              "version": "0.1.2",
+              "transport": {
+                "type": "stdio"
+              }
+            }
+          ],
+          "remotes": []
+        },
+        {
+          "name": "io.github.sbroenne/mcp-server-excel",
+          "version": "1.10.6",
+          "description": "Excel automation for AI - Sheets, Power Query, DAX, VBA, Tables, Ranges and more. Windows only.",
+          "packages": [
+            {
+              "registryType": "nuget",
+              "identifier": "Sbroenne.ExcelMcp.McpServer",
+              "version": "1.10.6",
+              "transport": {
+                "type": "stdio"
+              }
+            }
+          ],
+          "remotes": []
+        },
+        {
+          "name": "io.github.dsbissett/excel-webview2-mcp",
+          "version": "0.0.13",
+          "description": "MCP server for Excel add-ins via WebView2 CDP",
+          "packages": [
+            {
+              "registryType": "npm",
+              "identifier": "@dsbissett/excel-webview2-mcp",
+              "version": "0.0.13",
+              "transport": {
+                "type": "stdio"
+              }
+            }
+          ],
+          "remotes": []
+        },
+        {
+          "name": "io.github.dosev-ai/mcp-office-excel",
+          "version": "0.7.0",
+          "description": "65-tool Excel MCP server. Read, write, format, and export .xlsx files. Windows-first.",
+          "packages": [
+            {
+              "registryType": "pypi",
+              "identifier": "mcp-office",
+              "version": "0.7.0",
+              "runtimeHint": "uvx",
+              "transport": {
+                "type": "stdio"
+              },
+              "runtimeArguments": [
+                {
+                  "value": "mcp-office",
+                  "type": "named",
+                  "name": "--from"
+                },
+                {
+                  "value": "excelmcp",
+                  "type": "positional"
+                }
+              ],
+              "environmentVariables": [
+                {
+                  "description": "Comma-separated directory roots allowed for file access. Required — no files are accessible without this.",
+                  "isRequired": true,
+                  "name": "EXCEL_ALLOWLIST_ROOTS"
+                },
+                {
+                  "description": "Set to 'true' to enable write operations (cell writes, sheet creation, formatting).",
+                  "name": "EXCEL_ENABLE_WRITE"
+                },
+                {
+                  "description": "Set to 'true' to activate COM-backed tools: recalculate_workbook, export_as_pdf, hydrate_template, pivot_table, and evaluate_formula(live=True). Windows-only — requires pywin32 and Microsoft Excel.",
+                  "name": "EXCEL_ENABLE_COM"
+                },
+                {
+                  "description": "Maximum number of rows/items returned per call. Default: 50.",
+                  "name": "EXCEL_MAX_ITEMS"
+                }
+              ]
+            }
+          ],
+          "remotes": []
+        },
+        {
+          "name": "io.github.VOYAGER-Inc/excel-vision-mcp",
+          "version": "1.2.1",
+          "description": "Excel MCP with image extraction and write support — AI agents see and edit xlsx files",
+          "packages": [
+            {
+              "registryType": "pypi",
+              "registryBaseUrl": "https://pypi.org",
+              "identifier": "excel-vision-mcp",
+              "version": "1.2.1",
+              "transport": {
+                "type": "stdio"
+              }
+            }
+          ],
+          "remotes": []
+        }
+      ]
+    },
+    "github": {
+      "query": "github",
+      "hit_count": 100,
+      "top_candidates": [
+        {
+          "name": "io.github.8beeeaaat/touchdesigner-mcp-server",
+          "version": "1.2.0",
+          "description": "MCP server for TouchDesigner - Control and operate TouchDesigner projects through AI agents",
+          "packages": [
+            {
+              "registryType": "npm",
+              "identifier": "touchdesigner-mcp-server",
+              "version": "1.2.0",
+              "runtimeHint": "npx",
+              "transport": {
+                "type": "stdio"
+              }
+            },
+            {
+              "registryType": "mcpb",
+              "identifier": "https://github.com/8beeeaaat/touchdesigner-mcp/releases/download/v1.2.0/touchdesigner-mcp.mcpb",
+              "version": "1.2.0",
+              "fileSha256": "7a11f1b03ef1e009e018a9ccb0ec7e6c6c2db065a952822a7987063b1fa235b7",
+              "transport": {
+                "type": "stdio"
+              }
+            }
+          ],
+          "remotes": []
+        },
+        {
+          "name": "io.github.7mza/geolocation-mcp",
+          "version": "0.0.1",
+          "description": "An MCP server that provides fast and up-to-date IP geolocation data.",
+          "packages": [
+            {
+              "registryType": "oci",
+              "identifier": "7mza/geolocation-mcp:0.0.1",
+              "transport": {
+                "type": "streamable-http",
+                "url": "http://localhost:8891"
+              }
+            }
+          ],
+          "remotes": []
+        },
+        {
+          "name": "io.github.7grounds/fedlex-mcp",
+          "version": "1.0.0",
+          "description": "Swiss Federal Law (Fedlex) — search and retrieve articles from 11 federal laws.",
+          "packages": [],
+          "remotes": []
+        },
+        {
+          "name": "io.github.7figures007/highstory-mcp",
+          "version": "1.1.0",
+          "description": "High Story MCP Server - Automate AI content campaigns and social media management.",
+          "packages": [
+            {
+              "registryType": "npm",
+              "identifier": "highstory-mcp",
+              "version": "1.1.0",
+              "transport": {
+                "type": "stdio"
+              },
+              "environmentVariables": [
+                {
+                  "description": "The URL of your Supabase Edge Function",
+                  "isRequired": true,
+                  "format": "string",
+                  "name": "HIGHSTORY_SSE_URL"
+                },
+                {
+                  "description": "Your Supabase JWT access token",
+                  "isRequired": true,
+                  "format": "string",
+                  "isSecret": true,
+                  "name": "HIGHSTORY_TOKEN"
+                }
+              ]
+            }
+          ],
+          "remotes": []
+        },
+        {
+          "name": "io.github.78degrees/quantrisk",
+          "version": "1.0.3",
+          "description": "Portfolio risk analytics MCP server — VaR, Monte Carlo, stress testing, and more.",
+          "packages": [
+            {
+              "registryType": "npm",
+              "identifier": "@quantrisk/mcp-server",
+              "version": "1.0.3",
+              "transport": {
+                "type": "stdio"
+              },
+              "environmentVariables": [
+                {
+                  "description": "Your API key for the service",
+                  "isRequired": true,
+                  "format": "string",
+                  "isSecret": true,
+                  "name": "YOUR_API_KEY"
+                }
+              ]
+            }
+          ],
+          "remotes": []
+        }
+      ]
+    },
+    "google-cloud": {
+      "query": "google-cloud",
+      "hit_count": 0,
+      "top_candidates": []
+    },
+    "google_calendar": {
+      "query": "calendar",
+      "hit_count": 30,
+      "top_candidates": [
+        {
+          "name": "io.github.pipeworx-io/google_calendar",
+          "version": "0.1.0",
+          "description": "Google Calendar MCP Pack",
+          "packages": [],
+          "remotes": [
+            {
+              "type": "streamable-http",
+              "url": "https://gateway.pipeworx.io/google_calendar/mcp"
+            }
+          ]
+        },
+        {
+          "name": "io.github.infoinlet-marketplace/mcp-calendar",
+          "version": "0.1.1",
+          "description": "Google Calendar for AI agents — list/create/delete events and free-busy via OAuth token.",
+          "packages": [
+            {
+              "registryType": "npm",
+              "identifier": "@infoinlet/mcp-calendar",
+              "version": "0.1.1",
+              "transport": {
+                "type": "stdio"
+              }
+            }
+          ],
+          "remotes": []
+        },
+        {
+          "name": "io.github.AMMAR-62/mewcp-google-calendar",
+          "version": "1.0.0",
+          "description": "Schedule smarter - create, search, and manage Google Calendar events through AI.",
+          "packages": [
+            {
+              "registryType": "oci",
+              "identifier": "docker.io/ammar62/mewcp-google-calendar:latest",
+              "transport": {
+                "type": "streamable-http",
+                "url": "http://localhost:8080/mcp"
+              }
+            }
+          ],
+          "remotes": []
+        },
+        {
+          "name": "com.pulsemcp/google-calendar",
+          "version": "0.0.13",
+          "description": "MCP server for Google Calendar integration with service account support and domain-wide delegation.",
+          "packages": [
+            {
+              "registryType": "npm",
+              "registryBaseUrl": "https://registry.npmjs.org",
+              "identifier": "google-calendar-workspace-mcp-server",
+              "version": "0.0.13",
+              "runtimeHint": "npx",
+              "transport": {
+                "type": "stdio"
+              },
+              "runtimeArguments": [
+                {
+                  "value": "-y",
+                  "type": "positional"
+                }
+              ],
+              "environmentVariables": [
+                {
+                  "description": "Service account email address from Google Cloud Console.",
+                  "isRequired": true,
+                  "name": "GCAL_SERVICE_ACCOUNT_CLIENT_EMAIL"
+                },
+                {
+                  "description": "Service account private key in PEM format from Google Cloud Console.",
+                  "isRequired": true,
+                  "isSecret": true,
+                  "name": "GCAL_SERVICE_ACCOUNT_PRIVATE_KEY"
+                },
+                {
+                  "description": "Email address of the user whose calendar to access via domain-wide delegation.",
+                  "isRequired": true,
+                  "name": "GCAL_IMPERSONATE_EMAIL"
+                },
+                {
+                  "description": "Comma-separated list of tool groups to enable (readonly or readwrite).",
+                  "name": "ENABLED_TOOLGROUPS"
+                }
+              ]
+            }
+          ],
+          "remotes": []
+        },
+        {
+          "name": "ai.smithery/mayla-debug-mcp-google-calendar2",
+          "version": "1.0.0",
+          "description": "Schedule and manage Google Calendar events directly from your workspace. Check availability, view…",
+          "packages": [],
+          "remotes": [
+            {
+              "type": "streamable-http",
+              "url": "https://server.smithery.ai/@mayla-debug/mcp-google-calendar2/mcp",
+              "headers": [
+                {
+                  "description": "Bearer token for Smithery authentication",
+                  "value": "Bearer {smithery_api_key}",
+                  "name": "Authorization"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    "google_forms": {
+      "query": "forms",
+      "hit_count": 14,
+      "top_candidates": [
+        {
+          "name": "io.github.claude-book/mcp-server-google-forms",
+          "version": "0.5.0",
+          "description": "Cria, edita e publica Google Forms a partir do Claude: quizzes, seções e leitura de respostas.",
+          "packages": [
+            {
+              "registryType": "npm",
+              "identifier": "mcp-server-google-forms",
+              "version": "0.5.0",
+              "transport": {
+                "type": "stdio"
+              },
+              "environmentVariables": [
+                {
+                  "description": "Pasta com as credenciais do Google (client_secret*.json e config.json). Opcional — padrão: ~/.config/mcp-server-google-forms/",
+                  "format": "string",
+                  "name": "GOOGLE_FORMS_MCP_DIR"
+                }
+              ]
+            }
+          ],
+          "remotes": []
+        },
+        {
+          "name": "io.github.KamaruSama/mcp-google-forms",
+          "version": "1.0.1",
+          "description": "19 tools for Google Forms: create quizzes, add questions, set answer keys, read responses.",
+          "packages": [
+            {
+              "registryType": "pypi",
+              "identifier": "mcp-google-forms",
+              "version": "1.0.1",
+              "transport": {
+                "type": "stdio"
+              },
+              "environmentVariables": [
+                {
+                  "description": "Override the directory where OAuth credentials.json and token.json are stored (default: ~/.config/google-forms-mcp).",
+                  "format": "filepath",
+                  "name": "GOOGLE_FORMS_MCP_DIR"
+                }
+              ]
+            }
+          ],
+          "remotes": []
+        },
+        {
+          "name": "io.github.A1-x-Tech/mcp-google-forms",
+          "version": "1.0.0",
+          "description": "MCP server for the Google Forms API: create forms, manage questions, read responses and watches.",
+          "packages": [
+            {
+              "registryType": "npm",
+              "registryBaseUrl": "https://registry.npmjs.org",
+              "identifier": "mcp-google-forms",
+              "version": "1.0.0",
+              "transport": {
+                "type": "stdio"
+              },
+              "environmentVariables": [
+                {
+                  "description": "Google OAuth2 client id (refresh-token flow).",
+                  "name": "GOOGLE_FORMS_CLIENT_ID"
+                },
+                {
+                  "description": "Google OAuth2 client secret (refresh-token flow). Treat it as a secret.",
+                  "isSecret": true,
+                  "name": "GOOGLE_FORMS_CLIENT_SECRET"
+                },
+                {
+                  "description": "Google OAuth2 refresh token, exchanged for access tokens automatically. Treat it as a secret.",
+                  "isSecret": true,
+                  "name": "GOOGLE_FORMS_REFRESH_TOKEN"
+                },
+                {
+                  "description": "Static OAuth2 access token (~1h lifetime) — alternative to the refresh-token trio, mostly for testing.",
+                  "isSecret": true,
+                  "name": "GOOGLE_FORMS_ACCESS_TOKEN"
+                },
+                {
+                  "description": "API root override.",
+                  "default": "https://forms.googleapis.com",
+                  "name": "GOOGLE_FORMS_API_BASE"
+                },
+                {
+                  "description": "Per-request timeout in milliseconds.",
+                  "default": "60000",
+                  "name": "GOOGLE_FORMS_TIMEOUT_MS"
+                },
+                {
+                  "description": "Retries on transient errors (429 always; 5xx/network for reads).",
+                  "default": "3",
+                  "name": "GOOGLE_FORMS_MAX_RETRIES"
+                }
+              ]
+            }
+          ],
+          "remotes": []
+        },
+        {
+          "name": "ai.smithery/data-mindset-sts-google-forms-mcp",
+          "version": "1.0.0",
+          "description": "Create and manage Google Forms to run surveys and collect data. Add text and multiple-choice quest…",
+          "packages": [],
+          "remotes": [
+            {
+              "type": "streamable-http",
+              "url": "https://server.smithery.ai/@data-mindset/sts-google-forms-mcp/mcp",
+              "headers": [
+                {
+                  "description": "Bearer token for Smithery authentication",
+                  "value": "Bearer {smithery_api_key}",
+                  "name": "Authorization"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "name": "io.github.mwbidwell/bionicforms-mcp",
+          "version": "1.0.3",
+          "description": "Build forms, manage responses, and run AI analysis via the BionicForms API.",
+          "packages": [
+            {
+              "registryType": "npm",
+              "identifier": "@bionicforms/mcp-server",
+              "version": "1.0.3",
+              "transport": {
+                "type": "stdio"
+              },
+              "environmentVariables": [
+                {
+                  "description": "Your BionicForms API key (starts with bf_k1_)",
+                  "isRequired": true,
+                  "format": "string",
+                  "isSecret": true,
+                  "name": "BIONICFORMS_API_KEY"
+                }
+              ]
+            }
+          ],
+          "remotes": []
+        }
+      ]
+    },
+    "google_sheet": {
+      "query": "sheets",
+      "hit_count": 14,
+      "top_candidates": [
+        {
+          "name": "io.github.pipeworx-io/google_sheets",
+          "version": "0.1.0",
+          "description": "Google Sheets MCP Pack",
+          "packages": [],
+          "remotes": [
+            {
+              "type": "streamable-http",
+              "url": "https://gateway.pipeworx.io/google_sheets/mcp"
+            }
+          ]
+        },
+        {
+          "name": "io.github.moooonad/mcp-google-sheets-full",
+          "version": "0.2.0",
+          "description": "Full Google Sheets MCP: 26 tools + run_sheets_script escape hatch. User OAuth, no service account.",
+          "packages": [
+            {
+              "registryType": "npm",
+              "identifier": "mcp-google-sheets-full",
+              "version": "0.2.0",
+              "transport": {
+                "type": "stdio"
+              }
+            }
+          ],
+          "remotes": []
+        },
+        {
+          "name": "io.github.mcp-z/mcp-sheets",
+          "version": "1.0.7",
+          "description": "Google Sheets integration with OAuth, spreadsheet management, batch operations, and formatting",
+          "packages": [
+            {
+              "registryType": "npm",
+              "identifier": "@mcp-z/mcp-sheets",
+              "version": "1.0.7",
+              "runtimeHint": "npx",
+              "transport": {
+                "type": "stdio"
+              },
+              "runtimeArguments": [
+                {
+                  "type": "named",
+                  "name": "-y"
+                }
+              ],
+              "packageArguments": [
+                {
+                  "description": "Authentication mode",
+                  "choices": [
+                    "loopback-oauth",
+                    "service-account"
+                  ],
+                  "type": "named",
+                  "name": "--auth"
+                },
+                {
+                  "description": "Disable browser auto-open, return auth URL instead",
+                  "type": "named",
+                  "name": "--headless"
+                },
+                {
+                  "description": "OAuth redirect URI (default: ephemeral loopback)",
+                  "type": "named",
+                  "name": "--redirect-uri"
+                },
+                {
+                  "description": "Path to service account JSON key file (overrides GOOGLE_SERVICE_ACCOUNT_KEY_FILE env var)",
+                  "type": "named",
+                  "name": "--service-account-key-file"
+                },
+                {
+                  "description": "Override resource store URI for exported files",
+                  "type": "named",
+                  "name": "--resource-store-uri"
+                },
+                {
+                  "description": "Override base URL for HTTP transport (used for OAuth/DCR endpoints and file links)",
+                  "type": "named",
+                  "name": "--base-url"
+                },
+                {
+                  "description": "Override logging level",
+                  "choices": [
+                    "debug",
+                    "info",
+                    "warn",
+                    "error"
+                  ],
+                  "type": "named",
+                  "name": "--log-level"
+                }
+              ],
+              "environmentVariables": [
+                {
+                  "description": "Google OAuth client ID (required for OAuth authentication modes)",
+                  "isRequired": true,
+                  "placeholder": "123456789-abcdefghijk.apps.googleusercontent.com",
+                  "name": "GOOGLE_CLIENT_ID"
+                },
+                {
+                  "description": "Google OAuth client secret (optional for public clients)",
+                  "isSecret": true,
+                  "placeholder": "GOCSPX-abcdefghijklmnop",
+                  "name": "GOOGLE_CLIENT_SECRET"
+                },
+                {
+                  "description": "Path to service account JSON key file (required for service-account auth mode)",
+                  "placeholder": "/path/to/service-account-key.json",
+                  "name": "GOOGLE_SERVICE_ACCOUNT_KEY_FILE"
+                },
+                {
+                  "description": "Authentication mode",
+                  "value": "loopback-oauth",
+                  "placeholder": "loopback-oauth",
+                  "choices": [
+                    "loopback-oauth",
+                    "service-account"
+                  ],
+                  "name": "AUTH_MODE"
+                },
+                {
+                  "description": "Disable browser auto-open, return auth URL instead (true/false)",
+                  "default": "false",
+                  "placeholder": "false",
+                  "name": "HEADLESS"
+                },
+                {
+                  "description": "OAuth redirect URI (optional, default: ephemeral loopback)",
+                  "placeholder": "http://localhost:{PORT}/oauth/callback",
+                  "name": "REDIRECT_URI"
+                },
+                {
+                  "description": "Resource store URI for exported files (file://)",
+                  "value": "file://~/.mcp-z/mcp-sheets/files",
+                  "placeholder": "file://~/.mcp-z/mcp-sheets/files",
+                  "name": "RESOURCE_STORE_URI"
+                },
+                {
+                  "description": "HTTP server port (overrides --port)",
+                  "placeholder": "3000",
+                  "name": "PORT"
+                },
+                {
+                  "description": "Base URL for HTTP transport (used for OAuth/DCR endpoints and file links)",
+                  "placeholder": "http://localhost:{PORT}",
+                  "name": "BASE_URL"
+                },
+                {
+                  "description": "Logging level",
+                  "value": "info",
+                  "placeholder": "info",
+                  "choices": [
+                    "debug",
+                    "info",
+                    "warn",
+                    "error"
+                  ],
+                  "name": "LOG_LEVEL"
+                }
+              ]
+            },
+            {
+              "registryType": "npm",
+              "identifier": "@mcp-z/mcp-sheets",
+              "version": "1.0.7",
+              "runtimeHint": "npx",
+              "transport": {
+                "type": "streamable-http",
+                "url": "http://localhost:{PORT}/mcp"
+              },
+              "runtimeArguments": [
+                {
+                  "type": "named",
+                  "name": "-y"
+                }
+              ],
+              "packageArguments": [
+                {
+                  "description": "HTTP server port",
+                  "value": "9004",
+                  "type": "named",
+                  "name": "--port"
+                },
+                {
+                  "description": "Authentication mode",
+                  "choices": [
+                    "loopback-oauth",
+                    "service-account",
+                    "dcr"
+                  ],
+                  "type": "named",
+                  "name": "--auth"
+                },
+                {
+                  "description": "Disable browser auto-open, return auth URL instead",
+                  "type": "named",
+                  "name": "--headless"
+                },
+                {
+                  "description": "OAuth redirect URI (default: ephemeral loopback)",
+                  "type": "named",
+                  "name": "--redirect-uri"
+                },
+                {
+                  "description": "Path to service account JSON key file (overrides GOOGLE_SERVICE_ACCOUNT_KEY_FILE env var)",
+                  "type": "named",
+                  "name": "--service-account-key-file"
+                },
+                {
+                  "description": "DCR mode",
+                  "choices": [
+                    "self-hosted",
+                    "external"
+                  ],
+                  "type": "named",
+                  "name": "--dcr-mode"
+                },
+                {
+                  "description": "External verification endpoint URL (required for external DCR mode)",
+                  "type": "named",
+                  "name": "--dcr-verify-url"
+                },
+                {
+                  "description": "DCR client storage URI (for self-hosted DCR mode)",
+                  "type": "named",
+                  "name": "--dcr-store-uri"
+                },
+                {
+                  "description": "Override resource store URI for exported files",
+                  "type": "named",
+                  "name": "--resource-store-uri"
+                },
+                {
+                  "description": "Override base URL for HTTP transport (used for OAuth/DCR endpoints and file links)",
+                  "type": "named",
+                  "name": "--base-url"
+                },
+                {
+                  "description": "Override logging level",
+                  "choices": [
+                    "debug",
+                    "info",
+                    "warn",
+                    "error"
+                  ],
+                  "type": "named",
+                  "name": "--log-level"
+                }
+              ],
+              "environmentVariables": [
+                {
+                  "description": "Google OAuth client ID (required for OAuth authentication modes)",
+                  "isRequired": true,
+                  "placeholder": "123456789-abcdefghijk.apps.googleusercontent.com",
+                  "name": "GOOGLE_CLIENT_ID"
+                },
+                {
+                  "description": "Google OAuth client secret (optional for public clients)",
+                  "isSecret": true,
+                  "placeholder": "GOCSPX-abcdefghijklmnop",
+                  "name": "GOOGLE_CLIENT_SECRET"
+                },
+                {
+                  "description": "Path to service account JSON key file (required for service-account auth mode)",
+                  "placeholder": "/path/to/service-account-key.json",
+                  "name": "GOOGLE_SERVICE_ACCOUNT_KEY_FILE"
+                },
+                {
+                  "description": "Authentication mode",
+                  "value": "loopback-oauth",
+                  "placeholder": "loopback-oauth",
+                  "choices": [
+                    "loopback-oauth",
+                    "service-account",
+                    "dcr"
+                  ],
+                  "name": "AUTH_MODE"
+                },
+                {
+                  "description": "Disable browser auto-open, return auth URL instead (true/false)",
+                  "default": "false",
+                  "placeholder": "false",
+                  "name": "HEADLESS"
+                },
+                {
+                  "description": "OAuth redirect URI (optional, default: ephemeral loopback)",
+                  "placeholder": "http://localhost:{PORT}/oauth/callback",
+                  "name": "REDIRECT_URI"
+                },
+                {
+                  "description": "Dynamic Client Registration mode",
+                  "default": "self-hosted",
+                  "placeholder": "self-hosted",
+                  "choices": [
+                    "self-hosted",
+                    "external"
+                  ],
+                  "name": "DCR_MODE"
+                },
+                {
+                  "description": "External verification endpoint URL (required for external DCR mode)",
+                  "placeholder": "https://example.com/verify",
+                  "name": "DCR_VERIFY_URL"
+                },
+                {
+                  "description": "DCR client storage URI (for self-hosted DCR mode)",
+                  "default": "file://~/.mcp-z/mcp-sheets/dcr.json",
+                  "placeholder": "file://~/.mcp-z/mcp-sheets/dcr.json",
+                  "name": "DCR_STORE_URI"
+                },
+                {
+                  "description": "Resource store URI for exported files (file://)",
+                  "value": "file://~/.mcp-z/mcp-sheets/files",
+                  "placeholder": "file://~/.mcp-z/mcp-sheets/files",
+                  "name": "RESOURCE_STORE_URI"
+                },
+                {
+                  "description": "HTTP server port (overrides --port)",
+                  "placeholder": "3000",
+                  "name": "PORT"
+                },
+                {
+                  "description": "Base URL for HTTP transport (used for OAuth/DCR endpoints and file links)",
+                  "placeholder": "http://localhost:{PORT}",
+                  "name": "BASE_URL"
+                },
+                {
+                  "description": "Logging level",
+                  "value": "info",
+                  "placeholder": "info",
+                  "choices": [
+                    "debug",
+                    "info",
+                    "warn",
+                    "error"
+                  ],
+                  "name": "LOG_LEVEL"
+                }
+              ]
+            }
+          ],
+          "remotes": []
+        },
+        {
+          "name": "io.github.henilcalagiya/google-sheets-mcp",
+          "version": "0.1.6",
+          "description": "Powerful tools for automating Google Sheets using Model Context Protocol (MCP)",
+          "packages": [
+            {
+              "registryType": "pypi",
+              "registryBaseUrl": "https://pypi.org",
+              "identifier": "google-sheets-mcp",
+              "version": "0.1.6",
+              "transport": {
+                "type": "stdio"
+              }
+            }
+          ],
+          "remotes": []
+        },
+        {
+          "name": "io.github.freema/mcp-gsheets",
+          "version": "1.10.1",
+          "description": "MCP server for Google Sheets API — read, write, format, batch operations.",
+          "packages": [
+            {
+              "registryType": "npm",
+              "registryBaseUrl": "https://registry.npmjs.org",
+              "identifier": "mcp-gsheets",
+              "version": "1.10.1",
+              "transport": {
+                "type": "stdio"
+              },
+              "environmentVariables": [
+                {
+                  "description": "Google Cloud project ID",
+                  "isRequired": true,
+                  "name": "GOOGLE_PROJECT_ID"
+                },
+                {
+                  "description": "Path to service account key JSON file (auth method 1)",
+                  "name": "GOOGLE_APPLICATION_CREDENTIALS"
+                },
+                {
+                  "description": "Service account key as JSON string (auth method 2)",
+                  "isSecret": true,
+                  "name": "GOOGLE_SERVICE_ACCOUNT_KEY"
+                },
+                {
+                  "description": "Service account private key in PEM format (auth method 3)",
+                  "isSecret": true,
+                  "name": "GOOGLE_PRIVATE_KEY"
+                },
+                {
+                  "description": "Service account email (auth method 3)",
+                  "name": "GOOGLE_CLIENT_EMAIL"
+                }
+              ]
+            }
+          ],
+          "remotes": []
+        }
+      ]
+    },
+    "howtocook": {
+      "query": "howtocook",
+      "hit_count": 0,
+      "top_candidates": []
+    },
+    "huggingface": {
+      "query": "huggingface",
+      "hit_count": 2,
+      "top_candidates": [
+        {
+          "name": "io.github.pipeworx-io/huggingface",
+          "version": "0.1.0",
+          "description": "Hugging Face Hub MCP — models, datasets, spaces",
+          "packages": [],
+          "remotes": [
+            {
+              "type": "streamable-http",
+              "url": "https://gateway.pipeworx.io/huggingface/mcp"
+            }
+          ]
+        },
+        {
+          "name": "co.huggingface/hf-mcp-server",
+          "version": "0.2.33",
+          "description": "Connect to Hugging Face Hub and thousands of Gradio AI Applications",
+          "packages": [],
+          "remotes": [
+            {
+              "type": "streamable-http",
+              "url": "https://huggingface.co/mcp?login"
+            },
+            {
+              "type": "streamable-http",
+              "url": "https://huggingface.co/mcp",
+              "headers": [
+                {
+                  "description": "Hugging Face API token for authentication",
+                  "isSecret": true,
+                  "placeholder": "Bearer hf_xxxxxxxxxxxxxxxxxxxxxxxxxxxxx",
+                  "name": "Authorization"
+                }
+              ]
+            },
+            {
+              "type": "streamable-http",
+              "url": "https://huggingface.co/mcp"
+            }
+          ]
+        }
+      ]
+    },
+    "k8s": {
+      "query": "kubernetes",
+      "hit_count": 1,
+      "top_candidates": [
+        {
+          "name": "io.github.containers/kubernetes-mcp-server",
+          "version": "0.0.66",
+          "description": "A Model Context Protocol (MCP) server for Kubernetes and OpenShift",
+          "packages": [
+            {
+              "registryType": "npm",
+              "registryBaseUrl": "https://registry.npmjs.org",
+              "identifier": "kubernetes-mcp-server",
+              "version": "0.0.66",
+              "transport": {
+                "type": "stdio"
+              }
+            },
+            {
+              "registryType": "pypi",
+              "registryBaseUrl": "https://pypi.org",
+              "identifier": "kubernetes-mcp-server",
+              "version": "0.0.66",
+              "runtimeHint": "uvx",
+              "transport": {
+                "type": "stdio"
+              }
+            },
+            {
+              "registryType": "oci",
+              "identifier": "ghcr.io/containers/kubernetes-mcp-server:v0.0.66",
+              "runtimeHint": "docker",
+              "transport": {
+                "type": "streamable-http",
+                "url": "http://localhost:8080/mcp"
+              },
+              "runtimeArguments": [
+                {
+                  "description": "Volume mount for kubeconfig access (host_path:container_path)",
+                  "isRequired": true,
+                  "format": "string",
+                  "placeholder": "~/.kube/config:/kubeconfig:ro",
+                  "type": "named",
+                  "name": "-v"
+                },
+                {
+                  "description": "Environment variable to set the kubeconfig path inside the container",
+                  "isRequired": true,
+                  "format": "string",
+                  "default": "KUBECONFIG=/kubeconfig",
+                  "type": "named",
+                  "name": "-e"
+                },
+                {
+                  "description": "Port mapping for MCP server HTTP endpoint (host_port:container_port)",
+                  "isRequired": true,
+                  "format": "string",
+                  "default": "8080:8080",
+                  "type": "named",
+                  "name": "-p"
+                }
+              ]
+            }
+          ],
+          "remotes": []
+        }
+      ]
+    },
+    "notion_official": {
+      "query": "notion",
+      "hit_count": 11,
+      "top_candidates": [
+        {
+          "name": "com.notion/mcp",
+          "version": "1.0.1",
+          "description": "Official Notion MCP server",
+          "packages": [],
+          "remotes": [
+            {
+              "type": "streamable-http",
+              "url": "https://mcp.notion.com/mcp"
+            },
+            {
+              "type": "sse",
+              "url": "https://mcp.notion.com/sse"
+            }
+          ]
+        },
+        {
+          "name": "io.github.shck-dev/notion-mcp",
+          "version": "0.5.2",
+          "description": "Notion MCP server — search, export, and import pages as markdown",
+          "packages": [
+            {
+              "registryType": "npm",
+              "identifier": "@shck-dev/notion-mcp",
+              "version": "0.5.2",
+              "transport": {
+                "type": "stdio"
+              },
+              "environmentVariables": [
+                {
+                  "description": "Notion token_v2 cookie value from browser DevTools",
+                  "isRequired": true,
+                  "isSecret": true,
+                  "name": "NOTION_TOKEN"
+                },
+                {
+                  "description": "Notion user ID from x-notion-active-user-header",
+                  "isRequired": true,
+                  "name": "NOTION_USER_ID"
+                },
+                {
+                  "description": "Notion workspace ID from API request body",
+                  "isRequired": true,
+                  "name": "NOTION_SPACE_ID"
+                }
+              ]
+            }
+          ],
+          "remotes": []
+        },
+        {
+          "name": "io.github.pipeworx-io/notion_connect",
+          "version": "0.1.0",
+          "description": "Notion MCP Pack",
+          "packages": [],
+          "remotes": [
+            {
+              "type": "streamable-http",
+              "url": "https://gateway.pipeworx.io/notion_connect/mcp"
+            }
+          ]
+        },
+        {
+          "name": "io.github.n24q02m/better-notion-mcp",
+          "version": "2.39.0",
+          "description": "Markdown-first MCP server for Notion API with 8 composite tools and 39 actions.",
+          "packages": [
+            {
+              "registryType": "npm",
+              "identifier": "@n24q02m/better-notion-mcp",
+              "version": "2.39.0",
+              "runtimeHint": "npx",
+              "transport": {
+                "type": "stdio"
+              },
+              "environmentVariables": [
+                {
+                  "description": "Notion integration token. Create at https://www.notion.so/my-integrations",
+                  "isRequired": true,
+                  "isSecret": true,
+                  "name": "NOTION_TOKEN"
+                }
+              ]
+            },
+            {
+              "registryType": "oci",
+              "identifier": "docker.io/n24q02m/better-notion-mcp:latest",
+              "runtimeHint": "docker",
+              "transport": {
+                "type": "stdio"
+              },
+              "environmentVariables": [
+                {
+                  "description": "Notion integration token. Create at https://www.notion.so/my-integrations",
+                  "isRequired": true,
+                  "isSecret": true,
+                  "name": "NOTION_TOKEN"
+                }
+              ]
+            }
+          ],
+          "remotes": [
+            {
+              "type": "streamable-http",
+              "url": "https://notion.n24q02m.com/mcp"
+            }
+          ]
+        },
+        {
+          "name": "io.github.misterwigglesworth/easy-notion",
+          "version": "0.2.3",
+          "description": "Markdown-first Notion MCP server — 92% fewer tokens, 26 tools, round-trip fidelity.",
+          "packages": [
+            {
+              "registryType": "npm",
+              "identifier": "easy-notion-mcp",
+              "version": "0.2.3",
+              "transport": {
+                "type": "stdio"
+              },
+              "environmentVariables": [
+                {
+                  "description": "Notion integration token",
+                  "isRequired": true,
+                  "format": "string",
+                  "isSecret": true,
+                  "name": "NOTION_TOKEN"
+                },
+                {
+                  "description": "Default parent page ID for create_page (optional — falls back to workspace root in OAuth mode)",
+                  "format": "string",
+                  "name": "NOTION_ROOT_PAGE_ID"
+                }
+              ]
+            }
+          ],
+          "remotes": []
+        }
+      ]
+    },
+    "npx-fetch": {
+      "query": "fetch",
+      "hit_count": 55,
+      "top_candidates": [
+        {
+          "name": "io.github.social-freak-ltd/socialfetch",
+          "version": "0.13.5",
+          "description": "Public social-data API and live docs for AI coding agents.",
+          "packages": [],
+          "remotes": [
+            {
+              "type": "streamable-http",
+              "url": "https://api.socialfetch.dev/mcp"
+            }
+          ]
+        },
+        {
+          "name": "io.github.paimonchan/paimon-mcp-fetch",
+          "version": "0.1.2",
+          "description": "Fetch web pages with SSRF protection. Returns clean, readable markdown from any URL.",
+          "packages": [
+            {
+              "registryType": "mcpb",
+              "identifier": "https://github.com/paimonchan/paimon-mcp-fetch/releases/download/v0.1.2/paimon-mcp-fetch-0.1.2-windows-amd64.zip",
+              "fileSha256": "379d7927a0329c22ec8524e430a27e4b5f2662842684aab1abb02da4695bc4d7",
+              "transport": {
+                "type": "stdio"
+              },
+              "environmentVariables": [
+                {
+                  "description": "Maximum content length to return in characters",
+                  "default": "50000",
+                  "name": "PAIMON_MCP_FETCH_MAX_LENGTH"
+                },
+                {
+                  "description": "HTTP request timeout in seconds",
+                  "default": "30",
+                  "name": "PAIMON_MCP_FETCH_TIMEOUT"
+                },
+                {
+                  "description": "Disable robots.txt checking (use with caution)",
+                  "default": "false",
+                  "name": "PAIMON_MCP_FETCH_DISABLE_ROBOTS"
+                },
+                {
+                  "description": "Custom User-Agent string for HTTP requests",
+                  "default": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
+                  "name": "PAIMON_MCP_FETCH_USER_AGENT"
+                }
+              ]
+            }
+          ],
+          "remotes": []
+        },
+        {
+          "name": "io.github.lowenbjer/refetch",
+          "version": "1.0.0",
+          "description": "Fetch pages as markdown, search web and news, extract structured data. For AI agents.",
+          "packages": [],
+          "remotes": [
+            {
+              "type": "streamable-http",
+              "url": "https://refetch.cloud/mcp",
+              "headers": [
+                {
+                  "description": "Your refetch.cloud API key (starts with ftch_). Get one free at https://www.refetch.cloud/console",
+                  "isRequired": true,
+                  "isSecret": true,
+                  "name": "X-API-Key"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "name": "io.github.labtools-studio/fetchmcp",
+          "version": "0.1.1",
+          "description": "Drop-in fetch MCP: clean Markdown from any URL, with JS rendering and anti-bot.",
+          "packages": [
+            {
+              "registryType": "npm",
+              "identifier": "@labtoolsstudio/fetchmcp",
+              "version": "0.1.1",
+              "transport": {
+                "type": "stdio"
+              }
+            }
+          ],
+          "remotes": []
+        },
+        {
+          "name": "io.github.j0hanz/fetch-url-mcp",
+          "version": "3.0.1",
+          "description": "An MCP server that fetches web pages and converts them to clean, readable Markdown.",
+          "packages": [
+            {
+              "registryType": "npm",
+              "identifier": "@j0hanz/fetch-url-mcp",
+              "version": "3.0.1",
+              "transport": {
+                "type": "stdio"
+              }
+            }
+          ],
+          "remotes": []
+        }
+      ]
+    },
+    "pdf-tools": {
+      "query": "pdf",
+      "hit_count": 87,
+      "top_candidates": [
+        {
+          "name": "io.github.zhaoyaqi18/pdfslim",
+          "version": "0.1.0",
+          "description": "Compress PDFs to exact target sizes (82-93% smaller). Tools: compress_pdf, optimize_pdf, inspect_pdf",
+          "packages": [],
+          "remotes": [
+            {
+              "type": "streamable-http",
+              "url": "https://api.pdfslim.app/mcp"
+            }
+          ]
+        },
+        {
+          "name": "io.github.therealMrFunGuy/pdf-tools",
+          "version": "1.0.0",
+          "description": "Extract text and tables from PDFs, merge documents, and get metadata.",
+          "packages": [],
+          "remotes": [
+            {
+              "type": "sse",
+              "url": "https://pdf.rjctdlabs.xyz/sse",
+              "headers": [
+                {
+                  "description": "API key from https://auth.rjctdlabs.xyz/dashboard",
+                  "isRequired": true,
+                  "isSecret": true,
+                  "name": "X-API-Key"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "name": "io.github.ishan-maheshwari/dicepdf",
+          "version": "0.1.0",
+          "description": "Local-first PDF tools for AI agents: merge, split, extract, render, compress. Files stay on-device.",
+          "packages": [
+            {
+              "registryType": "npm",
+              "registryBaseUrl": "https://registry.npmjs.org",
+              "identifier": "@dicepdf/mcp",
+              "version": "0.1.0",
+              "transport": {
+                "type": "stdio"
+              }
+            }
+          ],
+          "remotes": []
+        },
+        {
+          "name": "io.github.benhuang21828/pdfkit",
+          "version": "1.0.2",
+          "description": "AI-powered PDF tools: fill forms, merge, extract data, and split PDFs",
+          "packages": [
+            {
+              "registryType": "npm",
+              "identifier": "pdfkit-mcp",
+              "version": "1.0.2",
+              "transport": {
+                "type": "stdio"
+              }
+            }
+          ],
+          "remotes": []
+        },
+        {
+          "name": "io.github.beepboop2025/pdf-suite-mcp",
+          "version": "2.1.3",
+          "description": "37 tools to read, create, merge, split, watermark, fill, redact & search PDFs. Local, no API key.",
+          "packages": [
+            {
+              "registryType": "npm",
+              "registryBaseUrl": "https://registry.npmjs.org",
+              "identifier": "pdf-suite-mcp",
+              "version": "2.1.2",
+              "transport": {
+                "type": "stdio"
+              }
+            }
+          ],
+          "remotes": []
+        }
+      ]
+    },
+    "playwright_with_chunk": {
+      "query": "playwright",
+      "hit_count": 10,
+      "top_candidates": [
+        {
+          "name": "io.github.oguzc/playwright-wizard-mcp",
+          "version": "0.1.6",
+          "description": "MCP server providing Playwright test generation wizard with intelligent prompts and best practices",
+          "packages": [
+            {
+              "registryType": "npm",
+              "identifier": "playwright-wizard-mcp",
+              "version": "0.1.6",
+              "transport": {
+                "type": "stdio"
+              }
+            }
+          ],
+          "remotes": []
+        },
+        {
+          "name": "com.pulsemcp/playwright-stealth",
+          "version": "0.2.3",
+          "description": "Browser automation using Playwright with optional stealth mode to bypass anti-bot protection.",
+          "packages": [
+            {
+              "registryType": "npm",
+              "registryBaseUrl": "https://registry.npmjs.org",
+              "identifier": "playwright-stealth-mcp-server",
+              "version": "0.2.3",
+              "runtimeHint": "npx",
+              "transport": {
+                "type": "stdio"
+              },
+              "runtimeArguments": [
+                {
+                  "value": "-y",
+                  "type": "positional"
+                }
+              ],
+              "environmentVariables": [
+                {
+                  "description": "Enable stealth mode with anti-detection measures.",
+                  "default": "false",
+                  "name": "STEALTH_MODE"
+                },
+                {
+                  "description": "Custom User-Agent string for stealth mode.",
+                  "name": "STEALTH_USER_AGENT"
+                },
+                {
+                  "description": "Mask Linux in User-Agent as Windows to avoid fingerprint mismatch.",
+                  "default": "true",
+                  "name": "STEALTH_MASK_LINUX"
+                },
+                {
+                  "description": "Custom locale for Accept-Language header in stealth mode.",
+                  "default": "en-US,en",
+                  "name": "STEALTH_LOCALE"
+                },
+                {
+                  "description": "Run browser in headless mode.",
+                  "default": "true",
+                  "name": "HEADLESS"
+                },
+                {
+                  "description": "Default timeout for Playwright actions in milliseconds.",
+                  "default": "30000",
+                  "name": "TIMEOUT"
+                },
+                {
+                  "description": "Default timeout for page navigation in milliseconds.",
+                  "default": "60000",
+                  "name": "NAVIGATION_TIMEOUT"
+                },
+                {
+                  "description": "Directory for storing screenshots.",
+                  "default": "/tmp/playwright-screenshots",
+                  "name": "SCREENSHOT_STORAGE_PATH"
+                },
+                {
+                  "description": "Directory for storing video recordings.",
+                  "default": "/tmp/playwright-videos",
+                  "name": "VIDEO_STORAGE_PATH"
+                },
+                {
+                  "description": "Proxy server URL for connections.",
+                  "name": "PROXY_URL"
+                },
+                {
+                  "description": "Proxy authentication username.",
+                  "isSecret": true,
+                  "name": "PROXY_USERNAME"
+                },
+                {
+                  "description": "Proxy authentication password.",
+                  "isSecret": true,
+                  "name": "PROXY_PASSWORD"
+                },
+                {
+                  "description": "Comma-separated list of hosts to bypass proxy.",
+                  "name": "PROXY_BYPASS"
+                },
+                {
+                  "description": "Comma-separated list of browser permissions to grant.",
+                  "name": "BROWSER_PERMISSIONS"
+                },
+                {
+                  "description": "Ignore HTTPS certificate errors.",
+                  "default": "true",
+                  "name": "IGNORE_HTTPS_ERRORS"
+                }
+              ]
+            }
+          ],
+          "remotes": []
+        },
+        {
+          "name": "com.clauxel.playwrightselectorguard/playwrightselectorguard-mcp",
+          "version": "1.0.0",
+          "description": "Playwright selector risk checks with healing suggestions and receipts.",
+          "packages": [],
+          "remotes": [
+            {
+              "type": "streamable-http",
+              "url": "https://playwrightselectorguard.clauxel.com/mcp",
+              "headers": [
+                {
+                  "description": "Bearer token from the product website.",
+                  "name": "Authorization"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "name": "io.github.vola-trebla/playwright-trace-decoder-mcp",
+          "version": "0.2.3",
+          "description": "MCP server for unpacking and analyzing Playwright trace.zip archives",
+          "packages": [
+            {
+              "registryType": "npm",
+              "identifier": "playwright-trace-decoder-mcp",
+              "version": "0.2.3",
+              "transport": {
+                "type": "stdio"
+              }
+            }
+          ],
+          "remotes": []
+        },
+        {
+          "name": "io.github.vola-trebla/playwright-spatial-layout-mcp",
+          "version": "0.2.0",
+          "description": "MCP server that gives AI agents geometric spatial awareness of web page layouts using Playwright",
+          "packages": [
+            {
+              "registryType": "npm",
+              "identifier": "playwright-spatial-layout-mcp",
+              "version": "0.2.0",
+              "transport": {
+                "type": "stdio"
+              }
+            }
+          ],
+          "remotes": []
+        }
+      ]
+    },
+    "pptx": {
+      "query": "powerpoint",
+      "hit_count": 4,
+      "top_candidates": [
+        {
+          "name": "io.powerpointengine/powerpoint-engine",
+          "version": "1.1.0",
+          "description": "Generate, edit, merge, translate and PDF-convert PowerPoint (.pptx) over MCP. 8 tools.",
+          "packages": [],
+          "remotes": [
+            {
+              "type": "streamable-http",
+              "url": "https://powerpointengine.io/api/mcp/mcp"
+            }
+          ]
+        },
+        {
+          "name": "io.github.dosev-ai/mcp-office-powerpoint",
+          "version": "0.7.0",
+          "description": "46-tool PowerPoint MCP server. Build, edit, and export .pptx files. Windows-first.",
+          "packages": [
+            {
+              "registryType": "pypi",
+              "identifier": "mcp-office",
+              "version": "0.7.0",
+              "runtimeHint": "uvx",
+              "transport": {
+                "type": "stdio"
+              },
+              "runtimeArguments": [
+                {
+                  "value": "mcp-office",
+                  "type": "named",
+                  "name": "--from"
+                },
+                {
+                  "value": "pptmcp",
+                  "type": "positional"
+                }
+              ],
+              "environmentVariables": [
+                {
+                  "description": "Comma-separated directory roots allowed for file access. Required — no files are accessible without this.",
+                  "isRequired": true,
+                  "name": "PPT_ALLOWLIST_ROOTS"
+                },
+                {
+                  "description": "Set to 'true' to enable write operations (slide editing and shape creation).",
+                  "name": "PPT_ENABLE_WRITE"
+                },
+                {
+                  "description": "Set to 'true' to activate COM-backed tools: export_slide, export_deck, run_slide_show, recalculate_charts, export_changed_slides_only. Windows-only — requires pywin32 and Microsoft PowerPoint.",
+                  "name": "PPT_ENABLE_COM"
+                }
+              ]
+            }
+          ],
+          "remotes": []
+        },
+        {
+          "name": "io.github.sbroenne/mcp-server-powerpoint",
+          "version": "0.1.4",
+          "description": "PowerPoint automation for AI: slides, shapes, tables, charts, images, notes. Windows only.",
+          "packages": [
+            {
+              "registryType": "nuget",
+              "identifier": "Sbroenne.PowerPointMcp.McpServer",
+              "version": "0.1.4",
+              "transport": {
+                "type": "stdio"
+              }
+            }
+          ],
+          "remotes": []
+        },
+        {
+          "name": "com.powerpoint-sucks/decks",
+          "version": "1.0.0",
+          "description": "Upload AI-written HTML presentations and manage expiring, revocable share links over OAuth.",
+          "packages": [],
+          "remotes": [
+            {
+              "type": "streamable-http",
+              "url": "https://powerpoint-sucks.com/mcp"
+            }
+          ]
+        }
+      ]
+    },
+    "scholarly_search": {
+      "query": "scholarly",
+      "hit_count": 0,
+      "top_candidates": []
+    },
+    "snowflake": {
+      "query": "snowflake",
+      "hit_count": 2,
+      "top_candidates": [
+        {
+          "name": "io.github.nsphung/mcp-snowflake-server",
+          "version": "0.14.1",
+          "description": "A Snowflake MCP server — SQL queries, schema exploration, and data insights for AI assistants",
+          "packages": [
+            {
+              "registryType": "pypi",
+              "registryBaseUrl": "https://pypi.org",
+              "identifier": "mcp-snowflake-server-nsp",
+              "version": "0.14.1",
+              "runtimeHint": "uvx",
+              "transport": {
+                "type": "stdio"
+              },
+              "packageArguments": [
+                {
+                  "description": "Snowflake account identifier",
+                  "type": "named",
+                  "name": "--account"
+                },
+                {
+                  "description": "Snowflake username",
+                  "type": "named",
+                  "name": "--user"
+                },
+                {
+                  "description": "Password (not required for key-pair / SSO)",
+                  "type": "named",
+                  "name": "--password"
+                },
+                {
+                  "description": "Virtual warehouse to use",
+                  "type": "named",
+                  "name": "--warehouse"
+                },
+                {
+                  "description": "Default database",
+                  "type": "named",
+                  "name": "--database"
+                },
+                {
+                  "description": "Default schema",
+                  "type": "named",
+                  "name": "--schema"
+                },
+                {
+                  "description": "Role to assume",
+                  "type": "named",
+                  "name": "--role"
+                },
+                {
+                  "description": "Authentication method. Defaults to 'snowflake' if not set. Valid values: snowflake, externalbrowser, snowflake_jwt, oauth, oauth_client_credentials",
+                  "type": "named",
+                  "name": "--authenticator"
+                },
+                {
+                  "description": "Absolute path to .p8 private key file",
+                  "type": "named",
+                  "name": "--private_key_file"
+                },
+                {
+                  "description": "Passphrase for encrypted private key",
+                  "type": "named",
+                  "name": "--private_key_file_pwd"
+                },
+                {
+                  "description": "Path to TOML connections file",
+                  "type": "named",
+                  "name": "--connections-file"
+                },
+                {
+                  "description": "Connection profile name in TOML file (required with --connections-file)",
+                  "type": "named",
+                  "name": "--connection-name"
+                },
+                {
+                  "description": "Enable write_query and create_table tools",
+                  "type": "named",
+                  "name": "--allow_write"
+                },
+                {
+                  "description": "Pre-load table schema as context://table/* resources (disables list_tables / describe_table)",
+                  "type": "named",
+                  "name": "--prefetch"
+                },
+                {
+                  "description": "Space-separated list of tool names to disable",
+                  "type": "named",
+                  "name": "--exclude_tools"
+                },
+                {
+                  "description": "Omit embedded JSON resources from responses (reduces context window usage)",
+                  "type": "named",
+                  "name": "--exclude-json-results"
+                },
+                {
+                  "description": "Directory for log file output",
+                  "type": "named",
+                  "name": "--log_dir"
+                },
+                {
+                  "description": "Log verbosity: DEBUG, INFO, WARNING, ERROR, CRITICAL",
+                  "default": "INFO",
+                  "choices": [
+                    "DEBUG",
+                    "INFO",
+                    "WARNING",
+                    "ERROR",
+                    "CRITICAL"
+                  ],
+                  "type": "named",
+                  "name": "--log_level"
+                }
+              ],
+              "environmentVariables": [
+                {
+                  "description": "Snowflake account identifier",
+                  "format": "string",
+                  "name": "SNOWFLAKE_ACCOUNT"
+                },
+                {
+                  "description": "Snowflake username",
+                  "format": "string",
+                  "name": "SNOWFLAKE_USER"
+                },
+                {
+                  "description": "Password (not required for key-pair / SSO)",
+                  "format": "string",
+                  "isSecret": true,
+                  "name": "SNOWFLAKE_PASSWORD"
+                },
+                {
+                  "description": "Virtual warehouse to use",
+                  "format": "string",
+                  "name": "SNOWFLAKE_WAREHOUSE"
+                },
+                {
+                  "description": "Default database",
+                  "format": "string",
+                  "name": "SNOWFLAKE_DATABASE"
+                },
+                {
+                  "description": "Default schema",
+                  "format": "string",
+                  "name": "SNOWFLAKE_SCHEMA"
+                },
+                {
+                  "description": "Role to assume",
+                  "format": "string",
+                  "name": "SNOWFLAKE_ROLE"
+                },
+                {
+                  "description": "Authentication method. Defaults to 'snowflake' if not set. Valid values: snowflake, externalbrowser, snowflake_jwt, oauth, oauth_client_credentials",
+                  "format": "string",
+                  "name": "SNOWFLAKE_AUTHENTICATOR"
+                },
+                {
+                  "description": "Absolute path to .p8 private key file",
+                  "format": "string",
+                  "name": "SNOWFLAKE_PRIVATE_KEY_FILE"
+                },
+                {
+                  "description": "Passphrase for encrypted private key",
+                  "format": "string",
+                  "isSecret": true,
+                  "name": "SNOWFLAKE_PRIVATE_KEY_FILE_PWD"
+                },
+                {
+                  "description": "OAuth 2.0 client ID (required for oauth_client_credentials authenticator)",
+                  "format": "string",
+                  "name": "SNOWFLAKE_OAUTH_CLIENT_ID"
+                },
+                {
+                  "description": "OAuth 2.0 client secret (required for oauth_client_credentials authenticator)",
+                  "format": "string",
+                  "isSecret": true,
+                  "name": "SNOWFLAKE_OAUTH_CLIENT_SECRET"
+                },
+                {
+                  "description": "OAuth 2.0 token endpoint URL (required for oauth_client_credentials authenticator)",
+                  "format": "string",
+                  "name": "SNOWFLAKE_OAUTH_TOKEN_REQUEST_URL"
+                },
+                {
+                  "description": "OAuth 2.0 scope (optional, e.g. session:role:MY_ROLE)",
+                  "format": "string",
+                  "name": "SNOWFLAKE_OAUTH_SCOPE"
+                },
+                {
+                  "description": "Pre-fetched OAuth bearer token (required for oauth authenticator)",
+                  "format": "string",
+                  "isSecret": true,
+                  "name": "SNOWFLAKE_TOKEN"
+                }
+              ]
+            },
+            {
+              "registryType": "oci",
+              "identifier": "docker.io/nsphung/mcp-snowflake-server-nsp:0.14.1",
+              "runtimeHint": "docker",
+              "transport": {
+                "type": "stdio"
+              },
+              "runtimeArguments": [
+                {
+                  "value": "--rm",
+                  "type": "positional"
+                },
+                {
+                  "value": "-i",
+                  "type": "positional"
+                }
+              ],
+              "packageArguments": [
+                {
+                  "description": "Snowflake account identifier",
+                  "type": "named",
+                  "name": "--account"
+                },
+                {
+                  "description": "Snowflake username",
+                  "type": "named",
+                  "name": "--user"
+                },
+                {
+                  "description": "Password (not required for key-pair / SSO)",
+                  "type": "named",
+                  "name": "--password"
+                },
+                {
+                  "description": "Virtual warehouse to use",
+                  "type": "named",
+                  "name": "--warehouse"
+                },
+                {
+                  "description": "Default database",
+                  "type": "named",
+                  "name": "--database"
+                },
+                {
+                  "description": "Default schema",
+                  "type": "named",
+                  "name": "--schema"
+                },
+                {
+                  "description": "Role to assume",
+                  "type": "named",
+                  "name": "--role"
+                },
+                {
+                  "description": "Authentication method. Defaults to 'snowflake' if not set. Valid values: snowflake, externalbrowser, snowflake_jwt, oauth, oauth_client_credentials",
+                  "type": "named",
+                  "name": "--authenticator"
+                },
+                {
+                  "description": "Absolute path to .p8 private key file",
+                  "type": "named",
+                  "name": "--private_key_file"
+                },
+                {
+                  "description": "Passphrase for encrypted private key",
+                  "type": "named",
+                  "name": "--private_key_file_pwd"
+                },
+                {
+                  "description": "Path to TOML connections file",
+                  "type": "named",
+                  "name": "--connections-file"
+                },
+                {
+                  "description": "Connection profile name in TOML file (required with --connections-file)",
+                  "type": "named",
+                  "name": "--connection-name"
+                },
+                {
+                  "description": "Enable write_query and create_table tools",
+                  "type": "named",
+                  "name": "--allow_write"
+                },
+                {
+                  "description": "Pre-load table schema as context://table/* resources (disables list_tables / describe_table)",
+                  "type": "named",
+                  "name": "--prefetch"
+                },
+                {
+                  "description": "Space-separated list of tool names to disable",
+                  "type": "named",
+                  "name": "--exclude_tools"
+                },
+                {
+                  "description": "Omit embedded JSON resources from responses (reduces context window usage)",
+                  "type": "named",
+                  "name": "--exclude-json-results"
+                },
+                {
+                  "description": "Directory for log file output",
+                  "type": "named",
+                  "name": "--log_dir"
+                },
+                {
+                  "description": "Log verbosity: DEBUG, INFO, WARNING, ERROR, CRITICAL",
+                  "default": "INFO",
+                  "choices": [
+                    "DEBUG",
+                    "INFO",
+                    "WARNING",
+                    "ERROR",
+                    "CRITICAL"
+                  ],
+                  "type": "named",
+                  "name": "--log_level"
+                }
+              ],
+              "environmentVariables": [
+                {
+                  "description": "Snowflake account identifier",
+                  "format": "string",
+                  "name": "SNOWFLAKE_ACCOUNT"
+                },
+                {
+                  "description": "Snowflake username",
+                  "format": "string",
+                  "name": "SNOWFLAKE_USER"
+                },
+                {
+                  "description": "Password (not required for key-pair / SSO)",
+                  "format": "string",
+                  "isSecret": true,
+                  "name": "SNOWFLAKE_PASSWORD"
+                },
+                {
+                  "description": "Virtual warehouse to use",
+                  "format": "string",
+                  "name": "SNOWFLAKE_WAREHOUSE"
+                },
+                {
+                  "description": "Default database",
+                  "format": "string",
+                  "name": "SNOWFLAKE_DATABASE"
+                },
+                {
+                  "description": "Default schema",
+                  "format": "string",
+                  "name": "SNOWFLAKE_SCHEMA"
+                },
+                {
+                  "description": "Role to assume",
+                  "format": "string",
+                  "name": "SNOWFLAKE_ROLE"
+                },
+                {
+                  "description": "Authentication method. Defaults to 'snowflake' if not set. Valid values: snowflake, externalbrowser, snowflake_jwt, oauth, oauth_client_credentials",
+                  "format": "string",
+                  "name": "SNOWFLAKE_AUTHENTICATOR"
+                },
+                {
+                  "description": "Absolute path to .p8 private key file",
+                  "format": "string",
+                  "name": "SNOWFLAKE_PRIVATE_KEY_FILE"
+                },
+                {
+                  "description": "Passphrase for encrypted private key",
+                  "format": "string",
+                  "isSecret": true,
+                  "name": "SNOWFLAKE_PRIVATE_KEY_FILE_PWD"
+                },
+                {
+                  "description": "OAuth 2.0 client ID (required for oauth_client_credentials authenticator)",
+                  "format": "string",
+                  "name": "SNOWFLAKE_OAUTH_CLIENT_ID"
+                },
+                {
+                  "description": "OAuth 2.0 client secret (required for oauth_client_credentials authenticator)",
+                  "format": "string",
+                  "isSecret": true,
+                  "name": "SNOWFLAKE_OAUTH_CLIENT_SECRET"
+                },
+                {
+                  "description": "OAuth 2.0 token endpoint URL (required for oauth_client_credentials authenticator)",
+                  "format": "string",
+                  "name": "SNOWFLAKE_OAUTH_TOKEN_REQUEST_URL"
+                },
+                {
+                  "description": "OAuth 2.0 scope (optional, e.g. session:role:MY_ROLE)",
+                  "format": "string",
+                  "name": "SNOWFLAKE_OAUTH_SCOPE"
+                },
+                {
+                  "description": "Pre-fetched OAuth bearer token (required for oauth authenticator)",
+                  "format": "string",
+                  "isSecret": true,
+                  "name": "SNOWFLAKE_TOKEN"
+                }
+              ]
+            }
+          ],
+          "remotes": []
+        },
+        {
+          "name": "io.github.Snowflake-Labs/mcp",
+          "version": "1.3.5",
+          "description": "MCP Server for Snowflake from Snowflake Labs",
+          "packages": [
+            {
+              "registryType": "pypi",
+              "registryBaseUrl": "https://pypi.org",
+              "identifier": "snowflake-labs-mcp",
+              "version": "1.3.5",
+              "transport": {
+                "type": "stdio"
+              },
+              "packageArguments": [
+                {
+                  "description": "Path to service specification file",
+                  "isRequired": true,
+                  "type": "named",
+                  "name": "--service-config-file"
+                },
+                {
+                  "description": "Account identifier (e.g. xy12345.us-east-1)",
+                  "type": "named",
+                  "name": "--account"
+                },
+                {
+                  "description": "Snowflake host URL",
+                  "type": "named",
+                  "name": "--host"
+                },
+                {
+                  "description": "Username for authentication",
+                  "type": "named",
+                  "name": "--user"
+                },
+                {
+                  "description": "Password or programmatic access token",
+                  "type": "named",
+                  "name": "--password"
+                },
+                {
+                  "description": "Role to use for connection",
+                  "type": "named",
+                  "name": "--role"
+                },
+                {
+                  "description": "Warehouse to use for queries",
+                  "type": "named",
+                  "name": "--warehouse"
+                },
+                {
+                  "description": "Whether passcode is embedded in password",
+                  "type": "named",
+                  "name": "--passcode-in-password"
+                },
+                {
+                  "description": "MFA passcode for authentication",
+                  "type": "named",
+                  "name": "--passcode"
+                },
+                {
+                  "description": "Private key for key pair authentication",
+                  "type": "named",
+                  "name": "--private-key"
+                },
+                {
+                  "description": "Path to private key file",
+                  "type": "named",
+                  "name": "--private-key-file"
+                },
+                {
+                  "description": "Password for encrypted private key",
+                  "type": "named",
+                  "name": "--private-key-file-pwd"
+                },
+                {
+                  "description": "Authentication type",
+                  "default": "snowflake",
+                  "type": "named",
+                  "name": "--authenticator"
+                },
+                {
+                  "description": "Name of connection from connections.toml (or config.toml) file",
+                  "type": "named",
+                  "name": "--connection-name"
+                },
+                {
+                  "description": "Transport for the MCP server",
+                  "default": "stdio",
+                  "choices": [
+                    "stdio",
+                    "http",
+                    "sse",
+                    "streamable-http"
+                  ],
+                  "type": "named",
+                  "name": "--transport"
+                },
+                {
+                  "description": "Host address to bind the server to (default: 0.0.0.0)",
+                  "default": "0.0.0.0",
+                  "type": "named",
+                  "name": "--server-host"
+                },
+                {
+                  "description": "Port number for the server to listen on (default: 9000)",
+                  "default": "9000",
+                  "type": "named",
+                  "name": "--port"
+                },
+                {
+                  "description": "Custom endpoint path for HTTP transports",
+                  "default": "/mcp",
+                  "type": "named",
+                  "name": "--endpoint"
+                }
+              ],
+              "environmentVariables": [
+                {
+                  "description": "Account identifier (e.g. xy12345.us-east-1)",
+                  "format": "string",
+                  "name": "SNOWFLAKE_ACCOUNT"
+                },
+                {
+                  "description": "Snowflake host URL",
+                  "format": "string",
+                  "name": "SNOWFLAKE_HOST"
+                },
+                {
+                  "description": "Username for authentication",
+                  "format": "string",
+                  "name": "SNOWFLAKE_USER"
+                },
+                {
+                  "description": "Password or programmatic access token",
+                  "format": "string",
+                  "isSecret": true,
+                  "name": "SNOWFLAKE_PASSWORD"
+                },
+                {
+                  "description": "Role to use for connection",
+                  "format": "string",
+                  "name": "SNOWFLAKE_ROLE"
+                },
+                {
+                  "description": "Warehouse to use for queries",
+                  "format": "string",
+                  "name": "SNOWFLAKE_WAREHOUSE"
+                },
+                {
+                  "description": "MFA passcode for authentication",
+                  "format": "string",
+                  "name": "SNOWFLAKE_PASSCODE"
+                },
+                {
+                  "description": "Private key for key pair authentication",
+                  "format": "string",
+                  "isSecret": true,
+                  "name": "SNOWFLAKE_PRIVATE_KEY"
+                },
+                {
+                  "description": "Path to private key file",
+                  "format": "string",
+                  "name": "SNOWFLAKE_PRIVATE_KEY_FILE"
+                },
+                {
+                  "description": "Password for encrypted private key",
+                  "format": "string",
+                  "name": "SNOWFLAKE_PRIVATE_KEY_FILE_PWD"
+                },
+                {
+                  "description": "Host address to bind the server to (default: 0.0.0.0)",
+                  "format": "string",
+                  "name": "SNOWFLAKE_MCP_HOST"
+                },
+                {
+                  "description": "Port number for the server to listen on (default: 9000)",
+                  "format": "number",
+                  "name": "SNOWFLAKE_MCP_PORT"
+                },
+                {
+                  "description": "Endpoint path for the MCP server (default: /mcp)",
+                  "format": "string",
+                  "name": "SNOWFLAKE_MCP_ENDPOINT"
+                }
+              ]
+            }
+          ],
+          "remotes": []
+        }
+      ]
+    },
+    "wandb": {
+      "query": "wandb",
+      "hit_count": 0,
+      "top_candidates": []
+    },
+    "woocommerce": {
+      "query": "woocommerce",
+      "hit_count": 3,
+      "top_candidates": [
+        {
+          "name": "io.github.wppoland/woocommerce-mcp",
+          "version": "0.1.1",
+          "description": "Read-only MCP server for WordPress + WooCommerce products, orders, sales, and posts.",
+          "packages": [
+            {
+              "registryType": "npm",
+              "identifier": "@wppoland/woocommerce-mcp",
+              "version": "0.1.1",
+              "transport": {
+                "type": "stdio"
+              },
+              "environmentVariables": [
+                {
+                  "description": "Base URL of the WordPress / WooCommerce store (HTTPS)",
+                  "isRequired": true,
+                  "format": "string",
+                  "name": "WP_URL"
+                },
+                {
+                  "description": "WooCommerce REST API consumer key (Read permission)",
+                  "format": "string",
+                  "isSecret": true,
+                  "name": "WC_CONSUMER_KEY"
+                },
+                {
+                  "description": "WooCommerce REST API consumer secret (Read permission)",
+                  "format": "string",
+                  "isSecret": true,
+                  "name": "WC_CONSUMER_SECRET"
+                }
+              ]
+            }
+          ],
+          "remotes": []
+        },
+        {
+          "name": "io.github.pipeworx-io/woocommerce",
+          "version": "0.1.0",
+          "description": "WooCommerce MCP Pack — wraps the WooCommerce REST API v3",
+          "packages": [],
+          "remotes": [
+            {
+              "type": "streamable-http",
+              "url": "https://gateway.pipeworx.io/woocommerce/mcp"
+            }
+          ]
+        },
+        {
+          "name": "io.github.AmitGurbani/mcp-server-woocommerce",
+          "version": "1.2.0",
+          "description": "101 tools for WooCommerce store management with field filtering and guided prompts.",
+          "packages": [
+            {
+              "registryType": "npm",
+              "identifier": "@amitgurbani/mcp-server-woocommerce",
+              "version": "1.2.0",
+              "transport": {
+                "type": "stdio"
+              }
+            }
+          ],
+          "remotes": []
+        }
+      ]
+    },
+    "word": {
+      "query": "word",
+      "hit_count": 58,
+      "top_candidates": [
+        {
+          "name": "net.word-cloud/wordcloud",
+          "version": "1.0.1",
+          "description": "Generate word clouds from text with custom fonts, colors, backgrounds, gradients, and shape masks",
+          "packages": [],
+          "remotes": [
+            {
+              "type": "streamable-http",
+              "url": "https://word-cloud.net/mcp"
+            }
+          ]
+        },
+        {
+          "name": "io.github.ykarapazar/word-mcp-live",
+          "version": "1.2.0",
+          "description": "Live Microsoft Word editing via MCP — tracked changes, undo, comments, 40+ tools",
+          "packages": [
+            {
+              "registryType": "pypi",
+              "identifier": "word-mcp-live",
+              "version": "1.2.0",
+              "transport": {
+                "type": "stdio"
+              },
+              "environmentVariables": [
+                {
+                  "description": "Author name shown on tracked changes and comments (default: AI Assistant)",
+                  "format": "string",
+                  "name": "MCP_AUTHOR"
+                },
+                {
+                  "description": "Author initials shown on comments (default: AI)",
+                  "format": "string",
+                  "name": "MCP_AUTHOR_INITIALS"
+                }
+              ]
+            }
+          ],
+          "remotes": []
+        },
+        {
+          "name": "io.github.wordofclout/acn-mcp-server",
+          "version": "0.9.5",
+          "description": "Guarded MCP server for agent-readable business truth, provenance, readiness, and discovery.",
+          "packages": [],
+          "remotes": [
+            {
+              "type": "streamable-http",
+              "url": "https://mcp.wordofclout.ai/mcp",
+              "headers": [
+                {
+                  "description": "Bearer token with the required ACN MCP scope.",
+                  "isRequired": true,
+                  "isSecret": true,
+                  "name": "Authorization"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "name": "io.github.tinygodsdev/word-aligner",
+          "version": "1.0.0",
+          "description": "Turn a phrase and its translation into a shareable word-alignment diagram.",
+          "packages": [],
+          "remotes": [
+            {
+              "type": "streamable-http",
+              "url": "https://aligner.tinygods.dev/mcp"
+            }
+          ]
+        },
+        {
+          "name": "io.github.swadegeiger1/word-mcp",
+          "version": "1.0.0",
+          "description": "Read, create, and modify Microsoft Word documents",
+          "packages": [
+            {
+              "registryType": "pypi",
+              "identifier": "word-mcp-server-swadegeiger1",
+              "version": "1.0.0",
+              "transport": {
+                "type": "stdio"
+              }
+            }
+          ],
+          "remotes": []
+        }
+      ]
+    },
+    "yahoo-finance": {
+      "query": "yahoo-finance",
+      "hit_count": 3,
+      "top_candidates": [
+        {
+          "name": "io.github.danishashko/yahoo-finance-mcp",
+          "version": "1.2.4",
+          "description": "Real-time Yahoo Finance data: quotes, history, financials, analyst ratings, options, and news.",
+          "packages": [
+            {
+              "registryType": "npm",
+              "registryBaseUrl": "https://registry.npmjs.org",
+              "identifier": "yahoo-finance-mcp-server",
+              "version": "1.2.4",
+              "runtimeHint": "npx",
+              "transport": {
+                "type": "stdio"
+              }
+            }
+          ],
+          "remotes": []
+        },
+        {
+          "name": "io.github.TheNextGenNexus/yahoo-finance-mcp-server",
+          "version": "1.0.1",
+          "description": "Get real-time stock quotes, historical data, and compare stocks via Yahoo Finance",
+          "packages": [
+            {
+              "registryType": "npm",
+              "identifier": "@thenextgennexus/yahoo-finance-mcp-server",
+              "version": "1.0.1",
+              "transport": {
+                "type": "stdio"
+              },
+              "environmentVariables": [
+                {
+                  "description": "Your Apify API token for accessing web scraping actors",
+                  "isRequired": true,
+                  "format": "string",
+                  "isSecret": true,
+                  "name": "APIFY_TOKEN"
+                }
+              ]
+            }
+          ],
+          "remotes": []
+        },
+        {
+          "name": "com.thenextgennexus/yahoo-finance-mcp-server",
+          "version": "1.0.0",
+          "description": "Yahoo fundamentals: earnings, P/E, analyst targets, peer comparisons for equity research.",
+          "packages": [],
+          "remotes": [
+            {
+              "type": "streamable-http",
+              "url": "https://nexgendata-mcp-proxy.steve-corbeil.workers.dev/yahoo-finance-mcp-server/mcp",
+              "headers": [
+                {
+                  "description": "Apify API token. Free tier at console.apify.com",
+                  "isRequired": true,
+                  "isSecret": true,
+                  "name": "Authorization"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    "youtube": {
+      "query": "youtube",
+      "hit_count": 24,
+      "top_candidates": [
+        {
+          "name": "sh.fetcher.youtube/mcp",
+          "version": "1.0.0",
+          "description": "15 YouTube endpoints. Pay per call in USDC via x402.",
+          "packages": [],
+          "remotes": [
+            {
+              "type": "streamable-http",
+              "url": "https://youtube.fetcher.sh/mcp"
+            }
+          ]
+        },
+        {
+          "name": "io.github.zlatkoc/youtube-summarize",
+          "version": "0.6.0",
+          "description": "MCP server that fetches YouTube video transcripts and optionally summarizes them",
+          "packages": [
+            {
+              "registryType": "pypi",
+              "identifier": "youtube-summarize",
+              "version": "0.6.0",
+              "transport": {
+                "type": "stdio"
+              }
+            }
+          ],
+          "remotes": []
+        },
+        {
+          "name": "io.github.wmarceau/youtube-creator",
+          "version": "1.0.0",
+          "description": "YouTube automation: upload videos, Shorts, manage playlists, get analytics",
+          "packages": [
+            {
+              "registryType": "pypi",
+              "identifier": "youtube-creator-mcp",
+              "version": "1.0.0",
+              "transport": {
+                "type": "stdio"
+              },
+              "environmentVariables": [
+                {
+                  "description": "Path to OAuth client secrets JSON from Google Cloud Console",
+                  "name": "YOUTUBE_CREDENTIALS_PATH"
+                },
+                {
+                  "description": "Path to store OAuth token (defaults to ~/.google/youtube_token.pickle)",
+                  "name": "YOUTUBE_TOKEN_PATH"
+                }
+              ]
+            }
+          ],
+          "remotes": []
+        },
+        {
+          "name": "io.github.pipeworx-io/youtube",
+          "version": "0.1.0",
+          "description": "YouTube MCP — wraps the YouTube Data API v3 (BYO API key)",
+          "packages": [],
+          "remotes": [
+            {
+              "type": "streamable-http",
+              "url": "https://gateway.pipeworx.io/youtube/mcp"
+            }
+          ]
+        },
+        {
+          "name": "io.github.miller-joe/youtube-mcp",
+          "version": "0.1.2",
+          "description": "MCP server for YouTube creator-ops with a ComfyUI bridge for AI thumbnail generation.",
+          "packages": [
+            {
+              "registryType": "npm",
+              "identifier": "@miller-joe/youtube-mcp",
+              "version": "0.1.2",
+              "transport": {
+                "type": "streamable-http",
+                "url": "http://localhost:9120/mcp"
+              },
+              "environmentVariables": [
+                {
+                  "description": "Google OAuth 2.0 Client ID (from Google Cloud Console, Desktop app type). See README for setup.",
+                  "isRequired": true,
+                  "format": "string",
+                  "name": "YOUTUBE_CLIENT_ID"
+                },
+                {
+                  "description": "Google OAuth 2.0 Client Secret. Pair with YOUTUBE_CLIENT_ID.",
+                  "isRequired": true,
+                  "format": "string",
+                  "isSecret": true,
+                  "name": "YOUTUBE_CLIENT_SECRET"
+                },
+                {
+                  "description": "Alternative to CLIENT_ID/CLIENT_SECRET: path to the JSON credentials file downloaded from Google Cloud.",
+                  "format": "string",
+                  "name": "YOUTUBE_CLIENT_SECRET_FILE"
+                },
+                {
+                  "description": "Refresh token storage path. Default: ~/.config/youtube-mcp/token.json",
+                  "format": "string",
+                  "name": "YOUTUBE_TOKEN_FILE"
+                },
+                {
+                  "description": "ComfyUI HTTP URL for the generate_and_set_thumbnail bridge tool. When unset, that tool is disabled.",
+                  "format": "string",
+                  "name": "COMFYUI_URL"
+                },
+                {
+                  "description": "Default ComfyUI checkpoint filename for bridge tool (default: sd_xl_base_1.0.safetensors)",
+                  "format": "string",
+                  "name": "COMFYUI_DEFAULT_CKPT"
+                }
+              ]
+            }
+          ],
+          "remotes": []
+        }
+      ]
+    },
+    "youtube_transcript": {
+      "query": "youtube",
+      "hit_count": 24,
+      "top_candidates": [
+        {
+          "name": "io.github.jkawamoto/mcp-youtube-transcript",
+          "version": "0.7.1",
+          "description": "An MCP server retrieving transcripts of YouTube videos",
+          "packages": [
+            {
+              "registryType": "mcpb",
+              "identifier": "https://github.com/jkawamoto/mcp-youtube-transcript/releases/download/v0.7.1/mcp-youtube-transcript.mcpb",
+              "version": "0.7.1",
+              "fileSha256": "f263400152bdee1c17b5ed56bee89dac1e3ec2f2b13d871eb2303cd730805bfb",
+              "transport": {
+                "type": "stdio"
+              }
+            }
+          ],
+          "remotes": []
+        },
+        {
+          "name": "io.github.coyaSONG/youtube-research",
+          "version": "1.2.0",
+          "description": "Citation-ready YouTube transcript research and optional channel intelligence for AI agents.",
+          "packages": [
+            {
+              "registryType": "npm",
+              "identifier": "@coyasong/youtube-mcp-server",
+              "version": "1.2.0",
+              "transport": {
+                "type": "stdio"
+              },
+              "environmentVariables": [
+                {
+                  "description": "Optional YouTube Data API v3 key for search, comments, metadata, and statistics.",
+                  "isSecret": true,
+                  "name": "YOUTUBE_API_KEY"
+                }
+              ]
+            }
+          ],
+          "remotes": []
+        },
+        {
+          "name": "com.youtubetranscriptdownload/transcripts",
+          "version": "1.0.0",
+          "description": "Clean YouTube transcripts for agents: single videos, channels, playlists, plus AI caption cleanup.",
+          "packages": [],
+          "remotes": [
+            {
+              "type": "streamable-http",
+              "url": "https://youtubetranscriptdownload.com/api/mcp",
+              "headers": [
+                {
+                  "description": "Bearer ytd_sk_... API key. Get a free key (25 free credits) at https://youtubetranscriptdownload.com/account",
+                  "isRequired": true,
+                  "isSecret": true,
+                  "name": "Authorization"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "name": "com.transcriptapi/youtube-transcript-and-youtube-search",
+          "version": "1.0.0",
+          "description": "💯 The fastest YouTube transcript + YouTube search MCP for AI agents. Try for free.",
+          "packages": [],
+          "remotes": [
+            {
+              "type": "streamable-http",
+              "url": "https://transcriptapi.com/mcp"
+            }
+          ]
+        },
+        {
+          "name": "com.thenextgennexus/youtube-media-mcp-server",
+          "version": "1.0.0",
+          "description": "YouTube video search with transcript extraction as first-class output.",
+          "packages": [],
+          "remotes": [
+            {
+              "type": "streamable-http",
+              "url": "https://nexgendata-mcp-proxy.steve-corbeil.workers.dev/youtube-media-mcp-server/mcp",
+              "headers": [
+                {
+                  "description": "Apify API token. Free tier at console.apify.com",
+                  "isRequired": true,
+                  "isSecret": true,
+                  "name": "Authorization"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  }
+}
