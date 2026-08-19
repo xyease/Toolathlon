@@ -1,0 +1,17 @@
+{
+  "type": "stdio",
+  "name": "bench__mcp-atlas__lara-translate",
+  "params": {
+    "command": "npx",
+    "args": [
+      "@translated/lara-mcp@0.0.11"
+    ],
+    "cwd": "${agent_workspace}",
+    "env": {
+      "LARA_ACCESS_KEY_ID": "${token.LARA_ACCESS_KEY_ID}",
+      "LARA_ACCESS_KEY_SECRET": "${token.LARA_ACCESS_KEY_SECRET}"
+    }
+  },
+  "client_session_timeout_seconds": 60,
+  "cache_tools_list": true
+}

@@ -1,0 +1,13 @@
+{
+  "type": "stdio",
+  "name": "bench__mcp-bench__Game_Trends",
+  "params": {
+    "command": "python",
+    "args": [
+      "server.py"
+    ],
+    "cwd": "/opt/bench_mcp/mcp-bench/game-trends-mcp"
+  },
+  "client_session_timeout_seconds": 60,
+  "cache_tools_list": true
+}

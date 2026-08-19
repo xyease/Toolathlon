@@ -1,0 +1,15 @@
+{
+  "type": "stdio",
+  "name": "bench__mcp-atlas__mongodb",
+  "params": {
+    "command": "npx",
+    "args": [
+      "mongodb-mcp-server@0.2.0",
+      "--connectionString",
+      "${token.MONGODB_CONNECTION_STRING}"
+    ],
+    "cwd": "${agent_workspace}"
+  },
+  "client_session_timeout_seconds": 60,
+  "cache_tools_list": true
+}

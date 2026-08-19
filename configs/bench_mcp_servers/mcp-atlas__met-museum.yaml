@@ -1,0 +1,13 @@
+{
+  "type": "stdio",
+  "name": "bench__mcp-atlas__met-museum",
+  "params": {
+    "command": "npx",
+    "args": [
+      "metmuseum-mcp@0.9.2"
+    ],
+    "cwd": "${agent_workspace}"
+  },
+  "client_session_timeout_seconds": 60,
+  "cache_tools_list": true
+}

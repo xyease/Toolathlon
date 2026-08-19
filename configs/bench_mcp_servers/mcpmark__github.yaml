@@ -1,0 +1,21 @@
+{
+  "type": "stdio",
+  "name": "bench__mcpmark__github",
+  "params": {
+    "command": "${podman_or_docker}",
+    "args": [
+      "run",
+      "-i",
+      "--rm",
+      "-e",
+      "GITHUB_PERSONAL_ACCESS_TOKEN",
+      "ghcr.io/github/github-mcp-server:v0.15.0"
+    ],
+    "cwd": "${agent_workspace}",
+    "env": {
+      "GITHUB_PERSONAL_ACCESS_TOKEN": "${token.GITHUB_PERSONAL_ACCESS_TOKEN}"
+    }
+  },
+  "client_session_timeout_seconds": 60,
+  "cache_tools_list": true
+}

@@ -1,0 +1,18 @@
+{
+  "type": "stdio",
+  "name": "bench__mcp-atlas__weather-data",
+  "params": {
+    "command": "uvx",
+    "args": [
+      "--from",
+      "git+https://github.com/geobio/weather-mcp-server",
+      "weather-mcp-server"
+    ],
+    "cwd": "${agent_workspace}",
+    "env": {
+      "WEATHER_API_KEY": "${token.WEATHER_API_KEY}"
+    }
+  },
+  "client_session_timeout_seconds": 60,
+  "cache_tools_list": true
+}

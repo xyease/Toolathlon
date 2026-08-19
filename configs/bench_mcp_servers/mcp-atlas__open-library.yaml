@@ -1,0 +1,13 @@
+{
+  "type": "stdio",
+  "name": "bench__mcp-atlas__open-library",
+  "params": {
+    "command": "npx",
+    "args": [
+      "@geobio/mcp-open-library@0.1.6"
+    ],
+    "cwd": "${agent_workspace}"
+  },
+  "client_session_timeout_seconds": 60,
+  "cache_tools_list": true
+}

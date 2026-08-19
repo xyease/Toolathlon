@@ -1,0 +1,16 @@
+{
+  "type": "stdio",
+  "name": "bench__mcp-atlas__alchemy",
+  "params": {
+    "command": "npx",
+    "args": [
+      "@alchemy/mcp-server@0.1.8"
+    ],
+    "cwd": "${agent_workspace}",
+    "env": {
+      "ALCHEMY_API_KEY": "${token.ALCHEMY_API_KEY}"
+    }
+  },
+  "client_session_timeout_seconds": 60,
+  "cache_tools_list": true
+}

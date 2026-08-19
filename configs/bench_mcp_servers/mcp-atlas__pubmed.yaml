@@ -1,0 +1,17 @@
+{
+  "type": "stdio",
+  "name": "bench__mcp-atlas__pubmed",
+  "params": {
+    "command": "uvx",
+    "args": [
+      "--from",
+      "git+https://github.com/geobio/PubMed-MCP-Server.git",
+      "python",
+      "-m",
+      "pubmed_server"
+    ],
+    "cwd": "${agent_workspace}"
+  },
+  "client_session_timeout_seconds": 60,
+  "cache_tools_list": true
+}

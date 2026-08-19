@@ -1,0 +1,14 @@
+{
+  "type": "stdio",
+  "name": "bench__mcp-bench__Time_MCP",
+  "params": {
+    "command": "python",
+    "args": [
+      "-m",
+      "mcp_server_time"
+    ],
+    "cwd": "/opt/bench_mcp/mcp-bench/time-mcp"
+  },
+  "client_session_timeout_seconds": 60,
+  "cache_tools_list": true
+}

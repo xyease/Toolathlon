@@ -1,0 +1,16 @@
+{
+  "type": "stdio",
+  "name": "bench__mcp-atlas__brave-search",
+  "params": {
+    "command": "npx",
+    "args": [
+      "@modelcontextprotocol/server-brave-search@0.6.2"
+    ],
+    "cwd": "${agent_workspace}",
+    "env": {
+      "BRAVE_API_KEY": "${token.BRAVE_API_KEY}"
+    }
+  },
+  "client_session_timeout_seconds": 60,
+  "cache_tools_list": true
+}

@@ -1,0 +1,13 @@
+{
+  "type": "stdio",
+  "name": "bench__mcp-atlas__context7",
+  "params": {
+    "command": "npx",
+    "args": [
+      "@upstash/context7-mcp@1.0.14"
+    ],
+    "cwd": "${agent_workspace}"
+  },
+  "client_session_timeout_seconds": 60,
+  "cache_tools_list": true
+}

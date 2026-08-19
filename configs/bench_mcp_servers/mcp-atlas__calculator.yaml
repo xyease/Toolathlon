@@ -1,0 +1,15 @@
+{
+  "type": "stdio",
+  "name": "bench__mcp-atlas__calculator",
+  "params": {
+    "command": "uvx",
+    "args": [
+      "--with",
+      "mcp>=1.9,<2",
+      "mcp-server-calculator==0.2.0"
+    ],
+    "cwd": "${agent_workspace}"
+  },
+  "client_session_timeout_seconds": 60,
+  "cache_tools_list": true
+}

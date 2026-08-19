@@ -1,0 +1,15 @@
+{
+  "type": "stdio",
+  "name": "bench__mcp-atlas__twelvedata",
+  "params": {
+    "command": "uvx",
+    "args": [
+      "mcp-server-twelve-data==0.2.5",
+      "-k",
+      "${token.TWELVE_DATA_API_KEY}"
+    ],
+    "cwd": "${agent_workspace}"
+  },
+  "client_session_timeout_seconds": 60,
+  "cache_tools_list": true
+}

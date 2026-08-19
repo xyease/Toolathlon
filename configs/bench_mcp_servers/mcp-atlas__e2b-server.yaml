@@ -1,0 +1,16 @@
+{
+  "type": "stdio",
+  "name": "bench__mcp-atlas__e2b-server",
+  "params": {
+    "command": "npx",
+    "args": [
+      "@e2b/mcp-server@0.2.0"
+    ],
+    "cwd": "${agent_workspace}",
+    "env": {
+      "E2B_API_KEY": "${token.E2B_API_KEY}"
+    }
+  },
+  "client_session_timeout_seconds": 60,
+  "cache_tools_list": true
+}

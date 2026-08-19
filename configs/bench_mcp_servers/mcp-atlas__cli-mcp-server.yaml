@@ -1,0 +1,21 @@
+{
+  "type": "stdio",
+  "name": "bench__mcp-atlas__cli-mcp-server",
+  "params": {
+    "command": "uvx",
+    "args": [
+      "cli-mcp-server==0.2.5"
+    ],
+    "cwd": "${agent_workspace}",
+    "env": {
+      "ALLOWED_DIR": "${agent_workspace}",
+      "ALLOWED_COMMANDS": "ls,cat,find",
+      "ALLOWED_FLAGS": "ALL",
+      "MAX_COMMAND_LENGTH": "1024",
+      "COMMAND_TIMEOUT": "30",
+      "ALLOW_SHELL_OPERATORS": "false"
+    }
+  },
+  "client_session_timeout_seconds": 60,
+  "cache_tools_list": true
+}

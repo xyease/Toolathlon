@@ -27,6 +27,7 @@ configs/notion_state.json
 configs/snowflake_rsa_key.p8
 configs/snowflake_rsa_key.pub
 configs/.mcp-auth/
+configs/bench_mcp_tokens.json
 
 deployment/k8s/
 ruige
@@ -60,6 +61,8 @@ deployment/*/*
 !deployment/*/scripts/
 !deployment/*/scripts/**
 deployment/*/scripts/__pycache__/
+!deployment/bench_mcp/
+!deployment/bench_mcp/**
 
 wandb
 
@@ -123,6 +126,14 @@ vis_traj/trajs
 duplicated_page_id.txt
 
 *.tmp
+
+# Public benchmark sources are reproducibly fetched by scripts/bench_mcp/bootstrap.sh.
+third_party/mcp-bench/
+third_party/mcp-atlas/
+third_party/mcpmark/
+
+# Generated MCP inventory and live tool-schema snapshots.
+artifacts/bench_mcp/
 
 configs/ports_config.yaml
 configs/port_changes*.json

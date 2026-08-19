@@ -1,0 +1,13 @@
+{
+  "type": "stdio",
+  "name": "bench__mcp-atlas__whois",
+  "params": {
+    "command": "npx",
+    "args": [
+      "@bharathvaj/whois-mcp@1.0.1"
+    ],
+    "cwd": "${agent_workspace}"
+  },
+  "client_session_timeout_seconds": 60,
+  "cache_tools_list": true
+}

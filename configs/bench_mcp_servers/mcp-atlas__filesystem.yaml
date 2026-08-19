@@ -1,0 +1,14 @@
+{
+  "type": "stdio",
+  "name": "bench__mcp-atlas__filesystem",
+  "params": {
+    "command": "npx",
+    "args": [
+      "@modelcontextprotocol/server-filesystem@2026.7.10",
+      "${agent_workspace}"
+    ],
+    "cwd": "${agent_workspace}"
+  },
+  "client_session_timeout_seconds": 60,
+  "cache_tools_list": true
+}

@@ -1,0 +1,19 @@
+{
+  "type": "stdio",
+  "name": "bench__mcp-atlas__slack",
+  "params": {
+    "command": "npx",
+    "args": [
+      "slack-mcp-server@1.1.23",
+      "--transport",
+      "stdio"
+    ],
+    "cwd": "${agent_workspace}",
+    "env": {
+      "SLACK_MCP_XOXC_TOKEN": "${token.SLACK_MCP_XOXC_TOKEN}",
+      "SLACK_MCP_XOXD_TOKEN": "${token.SLACK_MCP_XOXD_TOKEN}"
+    }
+  },
+  "client_session_timeout_seconds": 60,
+  "cache_tools_list": true
+}

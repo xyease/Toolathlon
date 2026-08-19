@@ -1,0 +1,13 @@
+{
+  "type": "stdio",
+  "name": "bench__mcp-atlas__ddg-search",
+  "params": {
+    "command": "uvx",
+    "args": [
+      "duckduckgo-mcp-server==0.5.0"
+    ],
+    "cwd": "${agent_workspace}"
+  },
+  "client_session_timeout_seconds": 60,
+  "cache_tools_list": true
+}

@@ -1,0 +1,18 @@
+{
+  "type": "stdio",
+  "name": "bench__mcp-atlas__mcp-code-executor",
+  "params": {
+    "command": "npx",
+    "args": [
+      "@geobio/code_execution_server@0.2.1"
+    ],
+    "cwd": "${agent_workspace}",
+    "env": {
+      "CODE_STORAGE_DIR": "${agent_workspace}/.bench_mcp_data/repos/mcp_code_executor_workspace",
+      "ENV_TYPE": "venv-uv",
+      "UV_VENV_PATH": "${agent_workspace}/.bench_mcp_data/repos/mcp_code_executor_workspace/.venv"
+    }
+  },
+  "client_session_timeout_seconds": 60,
+  "cache_tools_list": true
+}

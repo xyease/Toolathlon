@@ -1,0 +1,21 @@
+{
+  "type": "stdio",
+  "name": "bench__mcpmark__playwright",
+  "params": {
+    "command": "npx",
+    "args": [
+      "-y",
+      "@playwright/mcp@0.0.68",
+      "--headless",
+      "--isolated",
+      "--no-sandbox",
+      "--browser",
+      "chromium",
+      "--viewport-size",
+      "1280,720"
+    ],
+    "cwd": "${agent_workspace}"
+  },
+  "client_session_timeout_seconds": 60,
+  "cache_tools_list": true
+}

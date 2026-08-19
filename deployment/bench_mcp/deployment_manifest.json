@@ -1,0 +1,624 @@
+{
+  "schema_version": 1,
+  "registry": "artifacts/bench_mcp/registry_deduplicated.json",
+  "config_dir": "configs/bench_mcp_servers",
+  "summary": {
+    "baked-source": 22,
+    "baked-npm-package": 25,
+    "baked-uv-tool": 12,
+    "baked-python-tool": 1,
+    "nested-container": 1,
+    "streamable-http-adapter-required": 1
+  },
+  "servers": [
+    {
+      "id": "mcp-bench:OpenAPI Explorer",
+      "toolathlon_name": "bench__mcp-bench__OpenAPI_Explorer",
+      "source": "mcp-bench",
+      "transport": "stdio",
+      "deployment_mode": "baked-source",
+      "required_token_fields": [],
+      "config_file": "configs/bench_mcp_servers/mcp-bench__OpenAPI Explorer.yaml"
+    },
+    {
+      "id": "mcp-bench:Unit Converter",
+      "toolathlon_name": "bench__mcp-bench__Unit_Converter",
+      "source": "mcp-bench",
+      "transport": "stdio",
+      "deployment_mode": "baked-source",
+      "required_token_fields": [],
+      "config_file": "configs/bench_mcp_servers/mcp-bench__Unit Converter.yaml"
+    },
+    {
+      "id": "mcp-bench:Bibliomantic",
+      "toolathlon_name": "bench__mcp-bench__Bibliomantic",
+      "source": "mcp-bench",
+      "transport": "stdio",
+      "deployment_mode": "baked-source",
+      "required_token_fields": [],
+      "config_file": "configs/bench_mcp_servers/mcp-bench__Bibliomantic.yaml"
+    },
+    {
+      "id": "mcp-bench:BioMCP",
+      "toolathlon_name": "bench__mcp-bench__BioMCP",
+      "source": "mcp-bench",
+      "transport": "stdio",
+      "deployment_mode": "baked-source",
+      "required_token_fields": [
+        "NCI_API_KEY"
+      ],
+      "config_file": "configs/bench_mcp_servers/mcp-bench__BioMCP.yaml"
+    },
+    {
+      "id": "mcp-bench:Call for Papers",
+      "toolathlon_name": "bench__mcp-bench__Call_for_Papers",
+      "source": "mcp-bench",
+      "transport": "stdio",
+      "deployment_mode": "baked-source",
+      "required_token_fields": [],
+      "config_file": "configs/bench_mcp_servers/mcp-bench__Call for Papers.yaml"
+    },
+    {
+      "id": "mcp-bench:Car Price Evaluator",
+      "toolathlon_name": "bench__mcp-bench__Car_Price_Evaluator",
+      "source": "mcp-bench",
+      "transport": "stdio",
+      "deployment_mode": "baked-source",
+      "required_token_fields": [],
+      "config_file": "configs/bench_mcp_servers/mcp-bench__Car Price Evaluator.yaml"
+    },
+    {
+      "id": "mcp-bench:DEX Paprika",
+      "toolathlon_name": "bench__mcp-bench__DEX_Paprika",
+      "source": "mcp-bench",
+      "transport": "stdio",
+      "deployment_mode": "baked-source",
+      "required_token_fields": [],
+      "config_file": "configs/bench_mcp_servers/mcp-bench__DEX Paprika.yaml"
+    },
+    {
+      "id": "mcp-bench:FruityVice",
+      "toolathlon_name": "bench__mcp-bench__FruityVice",
+      "source": "mcp-bench",
+      "transport": "stdio",
+      "deployment_mode": "baked-source",
+      "required_token_fields": [],
+      "config_file": "configs/bench_mcp_servers/mcp-bench__FruityVice.yaml"
+    },
+    {
+      "id": "mcp-bench:Game Trends",
+      "toolathlon_name": "bench__mcp-bench__Game_Trends",
+      "source": "mcp-bench",
+      "transport": "stdio",
+      "deployment_mode": "baked-source",
+      "required_token_fields": [],
+      "config_file": "configs/bench_mcp_servers/mcp-bench__Game Trends.yaml"
+    },
+    {
+      "id": "mcp-bench:Huge Icons",
+      "toolathlon_name": "bench__mcp-bench__Huge_Icons",
+      "source": "mcp-bench",
+      "transport": "stdio",
+      "deployment_mode": "baked-source",
+      "required_token_fields": [],
+      "config_file": "configs/bench_mcp_servers/mcp-bench__Huge Icons.yaml"
+    },
+    {
+      "id": "mcp-bench:Hugging Face",
+      "toolathlon_name": "bench__mcp-bench__Hugging_Face",
+      "source": "mcp-bench",
+      "transport": "stdio",
+      "deployment_mode": "baked-source",
+      "required_token_fields": [
+        "HF_TOKEN"
+      ],
+      "config_file": "configs/bench_mcp_servers/mcp-bench__Hugging Face.yaml"
+    },
+    {
+      "id": "mcp-bench:Math MCP",
+      "toolathlon_name": "bench__mcp-bench__Math_MCP",
+      "source": "mcp-bench",
+      "transport": "stdio",
+      "deployment_mode": "baked-source",
+      "required_token_fields": [],
+      "config_file": "configs/bench_mcp_servers/mcp-bench__Math MCP.yaml"
+    },
+    {
+      "id": "mcp-bench:NixOS",
+      "toolathlon_name": "bench__mcp-bench__NixOS",
+      "source": "mcp-bench",
+      "transport": "stdio",
+      "deployment_mode": "baked-source",
+      "required_token_fields": [],
+      "config_file": "configs/bench_mcp_servers/mcp-bench__NixOS.yaml"
+    },
+    {
+      "id": "mcp-bench:OSINT Intelligence",
+      "toolathlon_name": "bench__mcp-bench__OSINT_Intelligence",
+      "source": "mcp-bench",
+      "transport": "stdio",
+      "deployment_mode": "baked-source",
+      "required_token_fields": [],
+      "config_file": "configs/bench_mcp_servers/mcp-bench__OSINT Intelligence.yaml"
+    },
+    {
+      "id": "mcp-bench:Reddit",
+      "toolathlon_name": "bench__mcp-bench__Reddit",
+      "source": "mcp-bench",
+      "transport": "stdio",
+      "deployment_mode": "baked-source",
+      "required_token_fields": [],
+      "config_file": "configs/bench_mcp_servers/mcp-bench__Reddit.yaml"
+    },
+    {
+      "id": "mcp-bench:Medical Calculator",
+      "toolathlon_name": "bench__mcp-bench__Medical_Calculator",
+      "source": "mcp-bench",
+      "transport": "stdio",
+      "deployment_mode": "baked-source",
+      "required_token_fields": [],
+      "config_file": "configs/bench_mcp_servers/mcp-bench__Medical Calculator.yaml"
+    },
+    {
+      "id": "mcp-bench:Movie Recommender",
+      "toolathlon_name": "bench__mcp-bench__Movie_Recommender",
+      "source": "mcp-bench",
+      "transport": "stdio",
+      "deployment_mode": "baked-source",
+      "required_token_fields": [],
+      "config_file": "configs/bench_mcp_servers/mcp-bench__Movie Recommender.yaml"
+    },
+    {
+      "id": "mcp-bench:NASA Data",
+      "toolathlon_name": "bench__mcp-bench__NASA_Data",
+      "source": "mcp-bench",
+      "transport": "stdio",
+      "deployment_mode": "baked-source",
+      "required_token_fields": [
+        "NASA_API_KEY"
+      ],
+      "config_file": "configs/bench_mcp_servers/mcp-bench__NASA Data.yaml"
+    },
+    {
+      "id": "mcp-bench:OKX Exchange",
+      "toolathlon_name": "bench__mcp-bench__OKX_Exchange",
+      "source": "mcp-bench",
+      "transport": "stdio",
+      "deployment_mode": "baked-source",
+      "required_token_fields": [],
+      "config_file": "configs/bench_mcp_servers/mcp-bench__OKX Exchange.yaml"
+    },
+    {
+      "id": "mcp-bench:Paper Search",
+      "toolathlon_name": "bench__mcp-bench__Paper_Search",
+      "source": "mcp-bench",
+      "transport": "stdio",
+      "deployment_mode": "baked-source",
+      "required_token_fields": [],
+      "config_file": "configs/bench_mcp_servers/mcp-bench__Paper Search.yaml"
+    },
+    {
+      "id": "mcp-bench:Scientific Computing",
+      "toolathlon_name": "bench__mcp-bench__Scientific_Computing",
+      "source": "mcp-bench",
+      "transport": "stdio",
+      "deployment_mode": "baked-source",
+      "required_token_fields": [],
+      "config_file": "configs/bench_mcp_servers/mcp-bench__Scientific Computing.yaml"
+    },
+    {
+      "id": "mcp-bench:Time MCP",
+      "toolathlon_name": "bench__mcp-bench__Time_MCP",
+      "source": "mcp-bench",
+      "transport": "stdio",
+      "deployment_mode": "baked-source",
+      "required_token_fields": [],
+      "config_file": "configs/bench_mcp_servers/mcp-bench__Time MCP.yaml"
+    },
+    {
+      "id": "mcp-atlas:airtable",
+      "toolathlon_name": "bench__mcp-atlas__airtable",
+      "source": "mcp-atlas",
+      "transport": "stdio",
+      "deployment_mode": "baked-npm-package",
+      "required_token_fields": [
+        "AIRTABLE_API_KEY"
+      ],
+      "config_file": "configs/bench_mcp_servers/mcp-atlas__airtable.yaml"
+    },
+    {
+      "id": "mcp-atlas:alchemy",
+      "toolathlon_name": "bench__mcp-atlas__alchemy",
+      "source": "mcp-atlas",
+      "transport": "stdio",
+      "deployment_mode": "baked-npm-package",
+      "required_token_fields": [
+        "ALCHEMY_API_KEY"
+      ],
+      "config_file": "configs/bench_mcp_servers/mcp-atlas__alchemy.yaml"
+    },
+    {
+      "id": "mcp-atlas:arxiv",
+      "toolathlon_name": "bench__mcp-atlas__arxiv",
+      "source": "mcp-atlas",
+      "transport": "stdio",
+      "deployment_mode": "baked-uv-tool",
+      "required_token_fields": [],
+      "config_file": "configs/bench_mcp_servers/mcp-atlas__arxiv.yaml"
+    },
+    {
+      "id": "mcp-atlas:brave-search",
+      "toolathlon_name": "bench__mcp-atlas__brave-search",
+      "source": "mcp-atlas",
+      "transport": "stdio",
+      "deployment_mode": "baked-npm-package",
+      "required_token_fields": [
+        "BRAVE_API_KEY"
+      ],
+      "config_file": "configs/bench_mcp_servers/mcp-atlas__brave-search.yaml"
+    },
+    {
+      "id": "mcp-atlas:calculator",
+      "toolathlon_name": "bench__mcp-atlas__calculator",
+      "source": "mcp-atlas",
+      "transport": "stdio",
+      "deployment_mode": "baked-uv-tool",
+      "required_token_fields": [],
+      "config_file": "configs/bench_mcp_servers/mcp-atlas__calculator.yaml"
+    },
+    {
+      "id": "mcp-atlas:cli-mcp-server",
+      "toolathlon_name": "bench__mcp-atlas__cli-mcp-server",
+      "source": "mcp-atlas",
+      "transport": "stdio",
+      "deployment_mode": "baked-uv-tool",
+      "required_token_fields": [],
+      "config_file": "configs/bench_mcp_servers/mcp-atlas__cli-mcp-server.yaml"
+    },
+    {
+      "id": "mcp-atlas:clinicaltrialsgov-mcp-server",
+      "toolathlon_name": "bench__mcp-atlas__clinicaltrialsgov-mcp-server",
+      "source": "mcp-atlas",
+      "transport": "stdio",
+      "deployment_mode": "baked-npm-package",
+      "required_token_fields": [],
+      "config_file": "configs/bench_mcp_servers/mcp-atlas__clinicaltrialsgov-mcp-server.yaml"
+    },
+    {
+      "id": "mcp-atlas:context7",
+      "toolathlon_name": "bench__mcp-atlas__context7",
+      "source": "mcp-atlas",
+      "transport": "stdio",
+      "deployment_mode": "baked-npm-package",
+      "required_token_fields": [],
+      "config_file": "configs/bench_mcp_servers/mcp-atlas__context7.yaml"
+    },
+    {
+      "id": "mcp-atlas:ddg-search",
+      "toolathlon_name": "bench__mcp-atlas__ddg-search",
+      "source": "mcp-atlas",
+      "transport": "stdio",
+      "deployment_mode": "baked-uv-tool",
+      "required_token_fields": [],
+      "config_file": "configs/bench_mcp_servers/mcp-atlas__ddg-search.yaml"
+    },
+    {
+      "id": "mcp-atlas:desktop-commander",
+      "toolathlon_name": "bench__mcp-atlas__desktop-commander",
+      "source": "mcp-atlas",
+      "transport": "stdio",
+      "deployment_mode": "baked-npm-package",
+      "required_token_fields": [],
+      "config_file": "configs/bench_mcp_servers/mcp-atlas__desktop-commander.yaml"
+    },
+    {
+      "id": "mcp-atlas:e2b-server",
+      "toolathlon_name": "bench__mcp-atlas__e2b-server",
+      "source": "mcp-atlas",
+      "transport": "stdio",
+      "deployment_mode": "baked-npm-package",
+      "required_token_fields": [
+        "E2B_API_KEY"
+      ],
+      "config_file": "configs/bench_mcp_servers/mcp-atlas__e2b-server.yaml"
+    },
+    {
+      "id": "mcp-atlas:exa",
+      "toolathlon_name": "bench__mcp-atlas__exa",
+      "source": "mcp-atlas",
+      "transport": "stdio",
+      "deployment_mode": "baked-npm-package",
+      "required_token_fields": [
+        "EXA_API_KEY"
+      ],
+      "config_file": "configs/bench_mcp_servers/mcp-atlas__exa.yaml"
+    },
+    {
+      "id": "mcp-atlas:fetch",
+      "toolathlon_name": "bench__mcp-atlas__fetch",
+      "source": "mcp-atlas",
+      "transport": "stdio",
+      "deployment_mode": "baked-uv-tool",
+      "required_token_fields": [],
+      "config_file": "configs/bench_mcp_servers/mcp-atlas__fetch.yaml"
+    },
+    {
+      "id": "mcp-atlas:filesystem",
+      "toolathlon_name": "bench__mcp-atlas__filesystem",
+      "source": "mcp-atlas",
+      "transport": "stdio",
+      "deployment_mode": "baked-npm-package",
+      "required_token_fields": [],
+      "config_file": "configs/bench_mcp_servers/mcp-atlas__filesystem.yaml"
+    },
+    {
+      "id": "mcp-atlas:git",
+      "toolathlon_name": "bench__mcp-atlas__git",
+      "source": "mcp-atlas",
+      "transport": "stdio",
+      "deployment_mode": "baked-uv-tool",
+      "required_token_fields": [],
+      "config_file": "configs/bench_mcp_servers/mcp-atlas__git.yaml"
+    },
+    {
+      "id": "mcp-atlas:google-maps",
+      "toolathlon_name": "bench__mcp-atlas__google-maps",
+      "source": "mcp-atlas",
+      "transport": "stdio",
+      "deployment_mode": "baked-npm-package",
+      "required_token_fields": [
+        "GOOGLE_MAPS_API_KEY"
+      ],
+      "config_file": "configs/bench_mcp_servers/mcp-atlas__google-maps.yaml"
+    },
+    {
+      "id": "mcp-atlas:google-workspace",
+      "toolathlon_name": "bench__mcp-atlas__google-workspace",
+      "source": "mcp-atlas",
+      "transport": "stdio",
+      "deployment_mode": "baked-npm-package",
+      "required_token_fields": [
+        "GOOGLE_CLIENT_ID",
+        "GOOGLE_CLIENT_SECRET",
+        "GOOGLE_REFRESH_TOKEN"
+      ],
+      "config_file": "configs/bench_mcp_servers/mcp-atlas__google-workspace.yaml"
+    },
+    {
+      "id": "mcp-atlas:lara-translate",
+      "toolathlon_name": "bench__mcp-atlas__lara-translate",
+      "source": "mcp-atlas",
+      "transport": "stdio",
+      "deployment_mode": "baked-npm-package",
+      "required_token_fields": [
+        "LARA_ACCESS_KEY_ID",
+        "LARA_ACCESS_KEY_SECRET"
+      ],
+      "config_file": "configs/bench_mcp_servers/mcp-atlas__lara-translate.yaml"
+    },
+    {
+      "id": "mcp-atlas:mcp-code-executor",
+      "toolathlon_name": "bench__mcp-atlas__mcp-code-executor",
+      "source": "mcp-atlas",
+      "transport": "stdio",
+      "deployment_mode": "baked-npm-package",
+      "required_token_fields": [],
+      "config_file": "configs/bench_mcp_servers/mcp-atlas__mcp-code-executor.yaml"
+    },
+    {
+      "id": "mcp-atlas:mcp-server-code-runner",
+      "toolathlon_name": "bench__mcp-atlas__mcp-server-code-runner",
+      "source": "mcp-atlas",
+      "transport": "stdio",
+      "deployment_mode": "baked-npm-package",
+      "required_token_fields": [],
+      "config_file": "configs/bench_mcp_servers/mcp-atlas__mcp-server-code-runner.yaml"
+    },
+    {
+      "id": "mcp-atlas:memory",
+      "toolathlon_name": "bench__mcp-atlas__memory",
+      "source": "mcp-atlas",
+      "transport": "stdio",
+      "deployment_mode": "baked-npm-package",
+      "required_token_fields": [],
+      "config_file": "configs/bench_mcp_servers/mcp-atlas__memory.yaml"
+    },
+    {
+      "id": "mcp-atlas:met-museum",
+      "toolathlon_name": "bench__mcp-atlas__met-museum",
+      "source": "mcp-atlas",
+      "transport": "stdio",
+      "deployment_mode": "baked-npm-package",
+      "required_token_fields": [],
+      "config_file": "configs/bench_mcp_servers/mcp-atlas__met-museum.yaml"
+    },
+    {
+      "id": "mcp-atlas:mongodb",
+      "toolathlon_name": "bench__mcp-atlas__mongodb",
+      "source": "mcp-atlas",
+      "transport": "stdio",
+      "deployment_mode": "baked-npm-package",
+      "required_token_fields": [
+        "MONGODB_CONNECTION_STRING"
+      ],
+      "config_file": "configs/bench_mcp_servers/mcp-atlas__mongodb.yaml"
+    },
+    {
+      "id": "mcp-atlas:national-parks",
+      "toolathlon_name": "bench__mcp-atlas__national-parks",
+      "source": "mcp-atlas",
+      "transport": "stdio",
+      "deployment_mode": "baked-npm-package",
+      "required_token_fields": [
+        "NPS_API_KEY"
+      ],
+      "config_file": "configs/bench_mcp_servers/mcp-atlas__national-parks.yaml"
+    },
+    {
+      "id": "mcp-atlas:open-library",
+      "toolathlon_name": "bench__mcp-atlas__open-library",
+      "source": "mcp-atlas",
+      "transport": "stdio",
+      "deployment_mode": "baked-npm-package",
+      "required_token_fields": [],
+      "config_file": "configs/bench_mcp_servers/mcp-atlas__open-library.yaml"
+    },
+    {
+      "id": "mcp-atlas:osm-mcp-server",
+      "toolathlon_name": "bench__mcp-atlas__osm-mcp-server",
+      "source": "mcp-atlas",
+      "transport": "stdio",
+      "deployment_mode": "baked-uv-tool",
+      "required_token_fields": [],
+      "config_file": "configs/bench_mcp_servers/mcp-atlas__osm-mcp-server.yaml"
+    },
+    {
+      "id": "mcp-atlas:oxylabs",
+      "toolathlon_name": "bench__mcp-atlas__oxylabs",
+      "source": "mcp-atlas",
+      "transport": "stdio",
+      "deployment_mode": "baked-uv-tool",
+      "required_token_fields": [
+        "OXYLABS_PASSWORD",
+        "OXYLABS_USERNAME"
+      ],
+      "config_file": "configs/bench_mcp_servers/mcp-atlas__oxylabs.yaml"
+    },
+    {
+      "id": "mcp-atlas:pubmed",
+      "toolathlon_name": "bench__mcp-atlas__pubmed",
+      "source": "mcp-atlas",
+      "transport": "stdio",
+      "deployment_mode": "baked-uv-tool",
+      "required_token_fields": [],
+      "config_file": "configs/bench_mcp_servers/mcp-atlas__pubmed.yaml"
+    },
+    {
+      "id": "mcp-atlas:slack",
+      "toolathlon_name": "bench__mcp-atlas__slack",
+      "source": "mcp-atlas",
+      "transport": "stdio",
+      "deployment_mode": "baked-npm-package",
+      "required_token_fields": [
+        "SLACK_MCP_XOXC_TOKEN",
+        "SLACK_MCP_XOXD_TOKEN"
+      ],
+      "config_file": "configs/bench_mcp_servers/mcp-atlas__slack.yaml"
+    },
+    {
+      "id": "mcp-atlas:twelvedata",
+      "toolathlon_name": "bench__mcp-atlas__twelvedata",
+      "source": "mcp-atlas",
+      "transport": "stdio",
+      "deployment_mode": "baked-uv-tool",
+      "required_token_fields": [
+        "TWELVE_DATA_API_KEY"
+      ],
+      "config_file": "configs/bench_mcp_servers/mcp-atlas__twelvedata.yaml"
+    },
+    {
+      "id": "mcp-atlas:weather",
+      "toolathlon_name": "bench__mcp-atlas__weather",
+      "source": "mcp-atlas",
+      "transport": "stdio",
+      "deployment_mode": "baked-npm-package",
+      "required_token_fields": [],
+      "config_file": "configs/bench_mcp_servers/mcp-atlas__weather.yaml"
+    },
+    {
+      "id": "mcp-atlas:weather-data",
+      "toolathlon_name": "bench__mcp-atlas__weather-data",
+      "source": "mcp-atlas",
+      "transport": "stdio",
+      "deployment_mode": "baked-uv-tool",
+      "required_token_fields": [
+        "WEATHER_API_KEY"
+      ],
+      "config_file": "configs/bench_mcp_servers/mcp-atlas__weather-data.yaml"
+    },
+    {
+      "id": "mcp-atlas:whois",
+      "toolathlon_name": "bench__mcp-atlas__whois",
+      "source": "mcp-atlas",
+      "transport": "stdio",
+      "deployment_mode": "baked-npm-package",
+      "required_token_fields": [],
+      "config_file": "configs/bench_mcp_servers/mcp-atlas__whois.yaml"
+    },
+    {
+      "id": "mcp-atlas:wikipedia",
+      "toolathlon_name": "bench__mcp-atlas__wikipedia",
+      "source": "mcp-atlas",
+      "transport": "stdio",
+      "deployment_mode": "baked-uv-tool",
+      "required_token_fields": [],
+      "config_file": "configs/bench_mcp_servers/mcp-atlas__wikipedia.yaml"
+    },
+    {
+      "id": "mcpmark:notion",
+      "toolathlon_name": "bench__mcpmark__notion",
+      "source": "mcpmark",
+      "transport": "stdio",
+      "deployment_mode": "baked-npm-package",
+      "required_token_fields": [
+        "OPENAPI_MCP_HEADERS"
+      ],
+      "config_file": "configs/bench_mcp_servers/mcpmark__notion.yaml"
+    },
+    {
+      "id": "mcpmark:playwright",
+      "toolathlon_name": "bench__mcpmark__playwright",
+      "source": "mcpmark",
+      "transport": "stdio",
+      "deployment_mode": "baked-npm-package",
+      "required_token_fields": [],
+      "config_file": "configs/bench_mcp_servers/mcpmark__playwright.yaml"
+    },
+    {
+      "id": "mcpmark:postgres",
+      "toolathlon_name": "bench__mcpmark__postgres",
+      "source": "mcpmark",
+      "transport": "stdio",
+      "deployment_mode": "baked-python-tool",
+      "required_token_fields": [
+        "DATABASE_URI"
+      ],
+      "config_file": "configs/bench_mcp_servers/mcpmark__postgres.yaml"
+    },
+    {
+      "id": "mcpmark:insforge",
+      "toolathlon_name": "bench__mcpmark__insforge",
+      "source": "mcpmark",
+      "transport": "stdio",
+      "deployment_mode": "baked-npm-package",
+      "required_token_fields": [
+        "INSFORGE_API_KEY",
+        "INSFORGE_BACKEND_URL"
+      ],
+      "config_file": "configs/bench_mcp_servers/mcpmark__insforge.yaml"
+    },
+    {
+      "id": "mcpmark:github",
+      "toolathlon_name": "bench__mcpmark__github",
+      "source": "mcpmark",
+      "transport": "stdio",
+      "deployment_mode": "nested-container",
+      "required_token_fields": [
+        "GITHUB_PERSONAL_ACCESS_TOKEN"
+      ],
+      "config_file": "configs/bench_mcp_servers/mcpmark__github.yaml"
+    },
+    {
+      "id": "mcpmark:supabase",
+      "toolathlon_name": null,
+      "source": "mcpmark",
+      "transport": "http",
+      "deployment_mode": "streamable-http-adapter-required",
+      "required_token_fields": [
+        "SUPABASE_API_KEY",
+        "SUPABASE_URL"
+      ],
+      "config_file": null
+    }
+  ]
+}

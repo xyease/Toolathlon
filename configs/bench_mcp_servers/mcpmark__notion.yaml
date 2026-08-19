@@ -1,0 +1,17 @@
+{
+  "type": "stdio",
+  "name": "bench__mcpmark__notion",
+  "params": {
+    "command": "npx",
+    "args": [
+      "-y",
+      "@notionhq/notion-mcp-server@1.9.1"
+    ],
+    "cwd": "${agent_workspace}",
+    "env": {
+      "OPENAPI_MCP_HEADERS": "${token.OPENAPI_MCP_HEADERS}"
+    }
+  },
+  "client_session_timeout_seconds": 60,
+  "cache_tools_list": true
+}

@@ -1,0 +1,16 @@
+{
+  "type": "stdio",
+  "name": "bench__mcp-atlas__memory",
+  "params": {
+    "command": "npx",
+    "args": [
+      "@modelcontextprotocol/server-memory@2025.8.4"
+    ],
+    "cwd": "${agent_workspace}",
+    "env": {
+      "MEMORY_FILE_PATH": "${agent_workspace}/.bench_mcp_data/repos/memory_mcp_server/memories-for-mcp.json"
+    }
+  },
+  "client_session_timeout_seconds": 60,
+  "cache_tools_list": true
+}

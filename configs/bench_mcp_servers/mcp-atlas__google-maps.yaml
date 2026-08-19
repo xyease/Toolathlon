@@ -1,0 +1,16 @@
+{
+  "type": "stdio",
+  "name": "bench__mcp-atlas__google-maps",
+  "params": {
+    "command": "npx",
+    "args": [
+      "@modelcontextprotocol/server-google-maps@0.6.2"
+    ],
+    "cwd": "${agent_workspace}",
+    "env": {
+      "GOOGLE_MAPS_API_KEY": "${token.GOOGLE_MAPS_API_KEY}"
+    }
+  },
+  "client_session_timeout_seconds": 60,
+  "cache_tools_list": true
+}

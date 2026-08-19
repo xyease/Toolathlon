@@ -1,0 +1,14 @@
+{
+  "type": "stdio",
+  "name": "bench__mcp-bench__Paper_Search",
+  "params": {
+    "command": "python",
+    "args": [
+      "-m",
+      "paper_search_mcp.server"
+    ],
+    "cwd": "/opt/bench_mcp/mcp-bench/paper-search-mcp"
+  },
+  "client_session_timeout_seconds": 60,
+  "cache_tools_list": true
+}

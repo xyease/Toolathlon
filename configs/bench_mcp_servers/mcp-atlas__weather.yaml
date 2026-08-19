@@ -1,0 +1,14 @@
+{
+  "type": "stdio",
+  "name": "bench__mcp-atlas__weather",
+  "params": {
+    "command": "npx",
+    "args": [
+      "-y",
+      "https://github.com/geobio/smitheryai-mcp-servers-weather"
+    ],
+    "cwd": "${agent_workspace}"
+  },
+  "client_session_timeout_seconds": 60,
+  "cache_tools_list": true
+}

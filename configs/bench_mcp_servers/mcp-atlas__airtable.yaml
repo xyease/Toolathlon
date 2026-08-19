@@ -1,0 +1,16 @@
+{
+  "type": "stdio",
+  "name": "bench__mcp-atlas__airtable",
+  "params": {
+    "command": "npx",
+    "args": [
+      "@felores/airtable-mcp-server@0.3.0"
+    ],
+    "cwd": "${agent_workspace}",
+    "env": {
+      "AIRTABLE_API_KEY": "${token.AIRTABLE_API_KEY}"
+    }
+  },
+  "client_session_timeout_seconds": 60,
+  "cache_tools_list": true
+}

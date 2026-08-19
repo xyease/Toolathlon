@@ -1,0 +1,13 @@
+{
+  "type": "stdio",
+  "name": "bench__mcp-atlas__mcp-server-code-runner",
+  "params": {
+    "command": "npx",
+    "args": [
+      "mcp-server-code-runner@0.1.7"
+    ],
+    "cwd": "${agent_workspace}"
+  },
+  "client_session_timeout_seconds": 60,
+  "cache_tools_list": true
+}

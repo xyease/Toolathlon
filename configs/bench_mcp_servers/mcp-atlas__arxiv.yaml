@@ -1,0 +1,13 @@
+{
+  "type": "stdio",
+  "name": "bench__mcp-atlas__arxiv",
+  "params": {
+    "command": "uvx",
+    "args": [
+      "arxiv-mcp-server==0.2.11"
+    ],
+    "cwd": "${agent_workspace}"
+  },
+  "client_session_timeout_seconds": 60,
+  "cache_tools_list": true
+}
