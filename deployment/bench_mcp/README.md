@@ -20,10 +20,21 @@ file, and required token fields for every entry.
 
 ## Generate the deployment layer
 
+The checked-in registry/configs are already generated. On a fresh host, the only
+mandatory preparation before building is to initialise the pinned submodules:
+
+```bash
+git submodule sync --recursive
+git submodule update --init --recursive --depth 1
+```
+
+Regeneration is optional and requires Python 3.10+ (3.12 is recommended). The
+bootstrap helper selects `python3.12`, a compatible `python3`, or `uv` in that order:
+
 ```bash
 bash scripts/bench_mcp/bootstrap.sh
-python3 scripts/bench_mcp/deduplicate_registry.py
-python3 scripts/bench_mcp/prepare_toolathlon_deployment.py
+python3.12 scripts/bench_mcp/deduplicate_registry.py
+python3.12 scripts/bench_mcp/prepare_toolathlon_deployment.py
 ```
 
 ## Build the Toolathlon-derived image
@@ -47,23 +58,31 @@ First finish the normal Toolathlon setup (`configs/global_configs.py`,
 the servers you are testing. Environment variables with the same names are also
 accepted.
 
+For a credential-free scan, the two Toolathlon config modules can be copied from
+their examples and the benchmark token file can contain just `{}`. Mount the three
+files into the container; do not bake secrets into the image. The
+`--credential-free` selector scans the 40 stdio configs whose manifest entries have
+no required token fields.
+
 Inside a container created from `toolathlon-bench-mcp:local` (mount a private token
 file and an output directory rather than baking credentials into the image):
 
 ```bash
 docker run --rm \
+  -v "$PWD/configs/global_configs.py:/workspace/configs/global_configs.py:ro" \
+  -v "$PWD/configs/token_key_session.py:/workspace/configs/token_key_session.py:ro" \
   -v "$PWD/configs/bench_mcp_tokens.json:/run/secrets/bench_mcp_tokens.json:ro" \
   -v "$PWD/artifacts/bench_mcp:/workspace/schema_output" \
   toolathlon-bench-mcp:local \
-  uv run python scripts/bench_mcp/collect_toolathlon_schemas.py \
-    --server mcp-atlas:calculator \
-    --server 'mcp-bench:Math MCP' \
+  /workspace/.venv/bin/python scripts/bench_mcp/collect_toolathlon_schemas.py \
+    --credential-free \
     --tokens /run/secrets/bench_mcp_tokens.json \
-    --output /workspace/schema_output/tool_schemas_toolathlon.json
+    --output /workspace/schema_output/tool_schemas_credential_free.json \
+    --timeout 120
 ```
 
-Use `--all` only for a deliberate full audit. The output is
-`artifacts/bench_mcp/tool_schemas_toolathlon.json`, with an `ok`, `missing_token`, or
+Use `--all` only for a deliberate full audit; entries without supplied credentials
+are recorded as `missing_token`. The output contains an `ok`, `missing_token`, or
 `error` status per server. Run servers sequentially to avoid uv/npm cache races and
 to make failures attributable.
 

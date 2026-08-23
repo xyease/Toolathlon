@@ -2,11 +2,11 @@
   "type": "stdio",
   "name": "bench__mcp-bench__Car_Price_Evaluator",
   "params": {
-    "command": "python",
+    "command": "/workspace/.venv/bin/python",
     "args": [
       "server.py"
     ],
-    "cwd": "/opt/bench_mcp/mcp-bench/car-price-mcp-main"
+    "cwd": "/opt/bench_mcp/mcp-bench/mcp_servers/car-price-mcp-main"
   },
   "client_session_timeout_seconds": 60,
   "cache_tools_list": true

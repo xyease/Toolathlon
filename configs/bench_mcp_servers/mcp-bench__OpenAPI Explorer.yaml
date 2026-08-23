@@ -7,7 +7,7 @@
       "index.js",
       "run"
     ],
-    "cwd": "/opt/bench_mcp/mcp-bench/openapi-mcp-server"
+    "cwd": "/opt/bench_mcp/mcp-bench/mcp_servers/openapi-mcp-server"
   },
   "client_session_timeout_seconds": 60,
   "cache_tools_list": true

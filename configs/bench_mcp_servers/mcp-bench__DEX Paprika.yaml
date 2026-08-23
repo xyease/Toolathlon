@@ -6,7 +6,7 @@
     "args": [
       "src/index.js"
     ],
-    "cwd": "/opt/bench_mcp/mcp-bench/dexpaprika-mcp"
+    "cwd": "/opt/bench_mcp/mcp-bench/mcp_servers/dexpaprika-mcp"
   },
   "client_session_timeout_seconds": 60,
   "cache_tools_list": true

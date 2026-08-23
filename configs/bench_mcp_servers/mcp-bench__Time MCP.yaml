@@ -2,12 +2,14 @@
   "type": "stdio",
   "name": "bench__mcp-bench__Time_MCP",
   "params": {
-    "command": "python",
+    "command": "/workspace/.venv/bin/python",
     "args": [
       "-m",
-      "mcp_server_time"
+      "mcp_server_time",
+      "--local-timezone",
+      "UTC"
     ],
-    "cwd": "/opt/bench_mcp/mcp-bench/time-mcp"
+    "cwd": "/opt/bench_mcp/mcp-bench/mcp_servers/time-mcp"
   },
   "client_session_timeout_seconds": 60,
   "cache_tools_list": true

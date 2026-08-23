@@ -2,11 +2,11 @@
   "type": "stdio",
   "name": "bench__mcp-bench__NixOS",
   "params": {
-    "command": "python",
+    "command": "/opt/bench_mcp/mcp-bench/mcp_servers/mcp-nixos/.venv/bin/python",
     "args": [
       "mcp_nixos/server.py"
     ],
-    "cwd": "/opt/bench_mcp/mcp-bench/mcp-nixos"
+    "cwd": "/opt/bench_mcp/mcp-bench/mcp_servers/mcp-nixos"
   },
   "client_session_timeout_seconds": 60,
   "cache_tools_list": true

@@ -2,12 +2,12 @@
   "type": "stdio",
   "name": "bench__mcp-bench__Unit_Converter",
   "params": {
-    "command": "python",
+    "command": "/workspace/.venv/bin/python",
     "args": [
       "-m",
       "unit_converter_mcp.server"
     ],
-    "cwd": "/opt/bench_mcp/mcp-bench/unit-converter-mcp"
+    "cwd": "/opt/bench_mcp/mcp-bench/mcp_servers/unit-converter-mcp"
   },
   "client_session_timeout_seconds": 60,
   "cache_tools_list": true

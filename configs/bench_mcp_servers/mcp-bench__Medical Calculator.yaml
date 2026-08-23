@@ -2,11 +2,11 @@
   "type": "stdio",
   "name": "bench__mcp-bench__Medical_Calculator",
   "params": {
-    "command": "python",
+    "command": "/opt/bench_mcp/mcp-bench/mcp_servers/medcalc/.venv/bin/python",
     "args": [
       "medcalc/__main__.py"
     ],
-    "cwd": "/opt/bench_mcp/mcp-bench/medcalc"
+    "cwd": "/opt/bench_mcp/mcp-bench/mcp_servers/medcalc"
   },
   "client_session_timeout_seconds": 60,
   "cache_tools_list": true

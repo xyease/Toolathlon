@@ -2,11 +2,11 @@
   "type": "stdio",
   "name": "bench__mcp-bench__Hugging_Face",
   "params": {
-    "command": "python",
+    "command": "/opt/bench_mcp/mcp-bench/mcp_servers/huggingface-mcp-server/.venv/bin/python",
     "args": [
       "src/huggingface/server.py"
     ],
-    "cwd": "/opt/bench_mcp/mcp-bench/huggingface-mcp-server",
+    "cwd": "/opt/bench_mcp/mcp-bench/mcp_servers/huggingface-mcp-server",
     "env": {
       "HF_TOKEN": "${token.HF_TOKEN}"
     }

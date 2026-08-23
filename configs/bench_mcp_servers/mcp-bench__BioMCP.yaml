@@ -2,13 +2,11 @@
   "type": "stdio",
   "name": "bench__mcp-bench__BioMCP",
   "params": {
-    "command": "uv",
+    "command": "/opt/bench_mcp/mcp-bench/mcp_servers/biomcp/.venv/bin/biomcp",
     "args": [
-      "run",
-      "biomcp",
       "run"
     ],
-    "cwd": "/opt/bench_mcp/mcp-bench/biomcp",
+    "cwd": "/opt/bench_mcp/mcp-bench/mcp_servers/biomcp",
     "env": {
       "NCI_API_KEY": "${token.NCI_API_KEY}"
     }

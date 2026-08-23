@@ -12,7 +12,7 @@
         "index.js",
         "run"
       ],
-      "cwd": "/home/accio_data/workgroup/lian/ToolathlonRollout/third_party/mcp-bench/openapi-mcp-server"
+      "cwd": "/data/lian/Toolathlon/third_party/mcp-bench/mcp_servers/openapi-mcp-server"
     },
     {
       "id": "mcp-bench:Unit Converter",
@@ -25,7 +25,7 @@
         "-m",
         "unit_converter_mcp.server"
       ],
-      "cwd": "/home/accio_data/workgroup/lian/ToolathlonRollout/third_party/mcp-bench/unit-converter-mcp"
+      "cwd": "/data/lian/Toolathlon/third_party/mcp-bench/mcp_servers/unit-converter-mcp"
     },
     {
       "id": "mcp-bench:Wikipedia",
@@ -40,7 +40,7 @@
         "-m",
         "wikipedia_mcp"
       ],
-      "cwd": "/home/accio_data/workgroup/lian/ToolathlonRollout/third_party/mcp-bench/wikipedia-mcp"
+      "cwd": "/data/lian/Toolathlon/third_party/mcp-bench/mcp_servers/wikipedia-mcp"
     },
     {
       "id": "mcp-bench:Google Maps",
@@ -56,7 +56,7 @@
         "--port",
         "3001"
       ],
-      "cwd": "/home/accio_data/workgroup/lian/ToolathlonRollout/third_party/mcp-bench/mcp-google-map",
+      "cwd": "/data/lian/Toolathlon/third_party/mcp-bench/mcp_servers/mcp-google-map",
       "url": "http://127.0.0.1:3001/mcp"
     },
     {
@@ -69,7 +69,7 @@
       "args": [
         "bibliomantic_server.py"
       ],
-      "cwd": "/home/accio_data/workgroup/lian/ToolathlonRollout/third_party/mcp-bench/bibliomantic-mcp-server"
+      "cwd": "/data/lian/Toolathlon/third_party/mcp-bench/mcp_servers/bibliomantic-mcp-server"
     },
     {
       "id": "mcp-bench:BioMCP",
@@ -85,7 +85,7 @@
         "biomcp",
         "run"
       ],
-      "cwd": "/home/accio_data/workgroup/lian/ToolathlonRollout/third_party/mcp-bench/biomcp"
+      "cwd": "/data/lian/Toolathlon/third_party/mcp-bench/mcp_servers/biomcp"
     },
     {
       "id": "mcp-bench:Call for Papers",
@@ -97,7 +97,7 @@
       "args": [
         "server.py"
       ],
-      "cwd": "/home/accio_data/workgroup/lian/ToolathlonRollout/third_party/mcp-bench/call-for-papers-mcp/call-for-papers-mcp-main"
+      "cwd": "/data/lian/Toolathlon/third_party/mcp-bench/mcp_servers/call-for-papers-mcp/call-for-papers-mcp-main"
     },
     {
       "id": "mcp-bench:Car Price Evaluator",
@@ -109,7 +109,7 @@
       "args": [
         "server.py"
       ],
-      "cwd": "/home/accio_data/workgroup/lian/ToolathlonRollout/third_party/mcp-bench/car-price-mcp-main"
+      "cwd": "/data/lian/Toolathlon/third_party/mcp-bench/mcp_servers/car-price-mcp-main"
     },
     {
       "id": "mcp-bench:Context7",
@@ -121,7 +121,7 @@
       "args": [
         "dist/index.js"
       ],
-      "cwd": "/home/accio_data/workgroup/lian/ToolathlonRollout/third_party/mcp-bench/context7-mcp"
+      "cwd": "/data/lian/Toolathlon/third_party/mcp-bench/mcp_servers/context7-mcp"
     },
     {
       "id": "mcp-bench:DEX Paprika",
@@ -133,7 +133,7 @@
       "args": [
         "src/index.js"
       ],
-      "cwd": "/home/accio_data/workgroup/lian/ToolathlonRollout/third_party/mcp-bench/dexpaprika-mcp"
+      "cwd": "/data/lian/Toolathlon/third_party/mcp-bench/mcp_servers/dexpaprika-mcp"
     },
     {
       "id": "mcp-bench:FruityVice",
@@ -145,7 +145,7 @@
       "args": [
         "server.py"
       ],
-      "cwd": "/home/accio_data/workgroup/lian/ToolathlonRollout/third_party/mcp-bench/fruityvice-mcp"
+      "cwd": "/data/lian/Toolathlon/third_party/mcp-bench/mcp_servers/fruityvice-mcp"
     },
     {
       "id": "mcp-bench:Game Trends",
@@ -157,7 +157,7 @@
       "args": [
         "server.py"
       ],
-      "cwd": "/home/accio_data/workgroup/lian/ToolathlonRollout/third_party/mcp-bench/game-trends-mcp"
+      "cwd": "/data/lian/Toolathlon/third_party/mcp-bench/mcp_servers/game-trends-mcp"
     },
     {
       "id": "mcp-bench:Huge Icons",
@@ -169,7 +169,7 @@
       "args": [
         "build/index.js"
       ],
-      "cwd": "/home/accio_data/workgroup/lian/ToolathlonRollout/third_party/mcp-bench/hugeicons-mcp-server"
+      "cwd": "/data/lian/Toolathlon/third_party/mcp-bench/mcp_servers/hugeicons-mcp-server"
     },
     {
       "id": "mcp-bench:Hugging Face",
@@ -183,7 +183,7 @@
       "args": [
         "src/huggingface/server.py"
       ],
-      "cwd": "/home/accio_data/workgroup/lian/ToolathlonRollout/third_party/mcp-bench/huggingface-mcp-server"
+      "cwd": "/data/lian/Toolathlon/third_party/mcp-bench/mcp_servers/huggingface-mcp-server"
     },
     {
       "id": "mcp-bench:Math MCP",
@@ -195,7 +195,7 @@
       "args": [
         "build/index.js"
       ],
-      "cwd": "/home/accio_data/workgroup/lian/ToolathlonRollout/third_party/mcp-bench/math-mcp"
+      "cwd": "/data/lian/Toolathlon/third_party/mcp-bench/mcp_servers/math-mcp"
     },
     {
       "id": "mcp-bench:NixOS",
@@ -207,7 +207,7 @@
       "args": [
         "mcp_nixos/server.py"
       ],
-      "cwd": "/home/accio_data/workgroup/lian/ToolathlonRollout/third_party/mcp-bench/mcp-nixos"
+      "cwd": "/data/lian/Toolathlon/third_party/mcp-bench/mcp_servers/mcp-nixos"
     },
     {
       "id": "mcp-bench:OSINT Intelligence",
@@ -219,7 +219,7 @@
       "args": [
         "mcp_osint_server/mcp_osint_server/main.py"
       ],
-      "cwd": "/home/accio_data/workgroup/lian/ToolathlonRollout/third_party/mcp-bench/mcp-osint-server"
+      "cwd": "/data/lian/Toolathlon/third_party/mcp-bench/mcp_servers/mcp-osint-server"
     },
     {
       "id": "mcp-bench:Reddit",
@@ -234,7 +234,7 @@
         "-m",
         "mcp_reddit.reddit_fetcher"
       ],
-      "cwd": "/home/accio_data/workgroup/lian/ToolathlonRollout/third_party/mcp-bench/mcp-reddit"
+      "cwd": "/data/lian/Toolathlon/third_party/mcp-bench/mcp_servers/mcp-reddit"
     },
     {
       "id": "mcp-bench:National Parks",
@@ -248,7 +248,7 @@
       "args": [
         "build/index.js"
       ],
-      "cwd": "/home/accio_data/workgroup/lian/ToolathlonRollout/third_party/mcp-bench/mcp-server-nationalparks"
+      "cwd": "/data/lian/Toolathlon/third_party/mcp-bench/mcp_servers/mcp-server-nationalparks"
     },
     {
       "id": "mcp-bench:Medical Calculator",
@@ -260,7 +260,7 @@
       "args": [
         "medcalc/__main__.py"
       ],
-      "cwd": "/home/accio_data/workgroup/lian/ToolathlonRollout/third_party/mcp-bench/medcalc"
+      "cwd": "/data/lian/Toolathlon/third_party/mcp-bench/mcp_servers/medcalc"
     },
     {
       "id": "mcp-bench:Metropolitan Museum",
@@ -272,7 +272,7 @@
       "args": [
         "dist/index.js"
       ],
-      "cwd": "/home/accio_data/workgroup/lian/ToolathlonRollout/third_party/mcp-bench/metmuseum-mcp"
+      "cwd": "/data/lian/Toolathlon/third_party/mcp-bench/mcp_servers/metmuseum-mcp"
     },
     {
       "id": "mcp-bench:Movie Recommender",
@@ -284,7 +284,7 @@
       "args": [
         "server.py"
       ],
-      "cwd": "/home/accio_data/workgroup/lian/ToolathlonRollout/third_party/mcp-bench/movie-recommender-mcp/movie-reccomender-mcp"
+      "cwd": "/data/lian/Toolathlon/third_party/mcp-bench/mcp_servers/movie-recommender-mcp/movie-reccomender-mcp"
     },
     {
       "id": "mcp-bench:NASA Data",
@@ -300,7 +300,7 @@
         "python",
         "main.py"
       ],
-      "cwd": "/home/accio_data/workgroup/lian/ToolathlonRollout/third_party/mcp-bench/nasa-mcp"
+      "cwd": "/data/lian/Toolathlon/third_party/mcp-bench/mcp_servers/nasa-mcp"
     },
     {
       "id": "mcp-bench:OKX Exchange",
@@ -312,7 +312,7 @@
       "args": [
         "build/index.js"
       ],
-      "cwd": "/home/accio_data/workgroup/lian/ToolathlonRollout/third_party/mcp-bench/okx-mcp"
+      "cwd": "/data/lian/Toolathlon/third_party/mcp-bench/mcp_servers/okx-mcp"
     },
     {
       "id": "mcp-bench:Paper Search",
@@ -325,7 +325,7 @@
         "-m",
         "paper_search_mcp.server"
       ],
-      "cwd": "/home/accio_data/workgroup/lian/ToolathlonRollout/third_party/mcp-bench/paper-search-mcp"
+      "cwd": "/data/lian/Toolathlon/third_party/mcp-bench/mcp_servers/paper-search-mcp"
     },
     {
       "id": "mcp-bench:Scientific Computing",
@@ -337,7 +337,7 @@
       "args": [
         "src/server.py"
       ],
-      "cwd": "/home/accio_data/workgroup/lian/ToolathlonRollout/third_party/mcp-bench/scientific_computation_mcp"
+      "cwd": "/data/lian/Toolathlon/third_party/mcp-bench/mcp_servers/scientific_computation_mcp"
     },
     {
       "id": "mcp-bench:Weather Data",
@@ -349,7 +349,7 @@
       "args": [
         "server.py"
       ],
-      "cwd": "/home/accio_data/workgroup/lian/ToolathlonRollout/third_party/mcp-bench/weather_mcp"
+      "cwd": "/data/lian/Toolathlon/third_party/mcp-bench/mcp_servers/weather_mcp"
     },
     {
       "id": "mcp-bench:Time MCP",
@@ -362,7 +362,7 @@
         "-m",
         "mcp_server_time"
       ],
-      "cwd": "/home/accio_data/workgroup/lian/ToolathlonRollout/third_party/mcp-bench/time-mcp"
+      "cwd": "/data/lian/Toolathlon/third_party/mcp-bench/mcp_servers/time-mcp"
     },
     {
       "id": "mcp-atlas:airtable",
@@ -376,7 +376,7 @@
       "args": [
         "@felores/airtable-mcp-server@0.3.0"
       ],
-      "cwd": "/home/accio_data/workgroup/lian/ToolathlonRollout",
+      "cwd": "/data/lian/Toolathlon",
       "notes": "Package versions are pinned by MCP Atlas."
     },
     {
@@ -391,7 +391,7 @@
       "args": [
         "@alchemy/mcp-server@0.1.8"
       ],
-      "cwd": "/home/accio_data/workgroup/lian/ToolathlonRollout",
+      "cwd": "/data/lian/Toolathlon",
       "notes": "Package versions are pinned by MCP Atlas."
     },
     {
@@ -402,10 +402,14 @@
       "env": {},
       "command": "uvx",
       "args": [
+        "--python",
+        "3.13",
+        "--with",
+        "mcp>=1.9,<2",
         "arxiv-mcp-server==0.2.11"
       ],
-      "cwd": "/home/accio_data/workgroup/lian/ToolathlonRollout",
-      "notes": "Package versions are pinned by MCP Atlas."
+      "cwd": "/data/lian/Toolathlon",
+      "notes": "Package versions are pinned by MCP Atlas. Runtime pinned to Python 3.13 and MCP SDK >=1.9,<2."
     },
     {
       "id": "mcp-atlas:brave-search",
@@ -419,7 +423,7 @@
       "args": [
         "@modelcontextprotocol/server-brave-search@0.6.2"
       ],
-      "cwd": "/home/accio_data/workgroup/lian/ToolathlonRollout",
+      "cwd": "/data/lian/Toolathlon",
       "notes": "Package versions are pinned by MCP Atlas."
     },
     {
@@ -430,12 +434,14 @@
       "env": {},
       "command": "uvx",
       "args": [
+        "--python",
+        "3.13",
         "--with",
         "mcp>=1.9,<2",
         "mcp-server-calculator==0.2.0"
       ],
-      "cwd": "/home/accio_data/workgroup/lian/ToolathlonRollout",
-      "notes": "Package versions are pinned by MCP Atlas. Added missing runtime dependency mcp>=1.9,<2."
+      "cwd": "/data/lian/Toolathlon",
+      "notes": "Package versions are pinned by MCP Atlas. Runtime pinned to Python 3.13 and MCP SDK >=1.9,<2."
     },
     {
       "id": "mcp-atlas:cli-mcp-server",
@@ -452,10 +458,14 @@
       },
       "command": "uvx",
       "args": [
+        "--python",
+        "3.13",
+        "--with",
+        "mcp>=1.9,<2",
         "cli-mcp-server==0.2.5"
       ],
-      "cwd": "/home/accio_data/workgroup/lian/ToolathlonRollout",
-      "notes": "Package versions are pinned by MCP Atlas."
+      "cwd": "/data/lian/Toolathlon",
+      "notes": "Package versions are pinned by MCP Atlas. Runtime pinned to Python 3.13 and MCP SDK >=1.9,<2."
     },
     {
       "id": "mcp-atlas:clinicaltrialsgov-mcp-server",
@@ -469,7 +479,7 @@
       "args": [
         "clinicaltrialsgov-mcp-server@1.0.8"
       ],
-      "cwd": "/home/accio_data/workgroup/lian/ToolathlonRollout",
+      "cwd": "/data/lian/Toolathlon",
       "notes": "Package versions are pinned by MCP Atlas."
     },
     {
@@ -482,7 +492,7 @@
       "args": [
         "@upstash/context7-mcp@1.0.14"
       ],
-      "cwd": "/home/accio_data/workgroup/lian/ToolathlonRollout",
+      "cwd": "/data/lian/Toolathlon",
       "notes": "Package versions are pinned by MCP Atlas."
     },
     {
@@ -493,10 +503,14 @@
       "env": {},
       "command": "uvx",
       "args": [
+        "--python",
+        "3.13",
+        "--with",
+        "mcp>=1.9,<2",
         "duckduckgo-mcp-server==0.5.0"
       ],
-      "cwd": "/home/accio_data/workgroup/lian/ToolathlonRollout",
-      "notes": "Package versions are pinned by MCP Atlas."
+      "cwd": "/data/lian/Toolathlon",
+      "notes": "Package versions are pinned by MCP Atlas. Runtime pinned to Python 3.13 and MCP SDK >=1.9,<2."
     },
     {
       "id": "mcp-atlas:desktop-commander",
@@ -508,7 +522,7 @@
       "args": [
         "@wonderwhy-er/desktop-commander@0.2.7"
       ],
-      "cwd": "/home/accio_data/workgroup/lian/ToolathlonRollout",
+      "cwd": "/data/lian/Toolathlon",
       "notes": "Package versions are pinned by MCP Atlas."
     },
     {
@@ -523,7 +537,7 @@
       "args": [
         "@e2b/mcp-server@0.2.0"
       ],
-      "cwd": "/home/accio_data/workgroup/lian/ToolathlonRollout",
+      "cwd": "/data/lian/Toolathlon",
       "notes": "Package versions are pinned by MCP Atlas."
     },
     {
@@ -538,7 +552,7 @@
       "args": [
         "exa-mcp-server@3.2.1"
       ],
-      "cwd": "/home/accio_data/workgroup/lian/ToolathlonRollout",
+      "cwd": "/data/lian/Toolathlon",
       "notes": "Package versions are pinned by MCP Atlas."
     },
     {
@@ -549,10 +563,14 @@
       "env": {},
       "command": "uvx",
       "args": [
+        "--python",
+        "3.13",
+        "--with",
+        "mcp>=1.9,<2",
         "mcp-server-fetch==2025.4.7"
       ],
-      "cwd": "/home/accio_data/workgroup/lian/ToolathlonRollout",
-      "notes": "Package versions are pinned by MCP Atlas."
+      "cwd": "/data/lian/Toolathlon",
+      "notes": "Package versions are pinned by MCP Atlas. Runtime pinned to Python 3.13 and MCP SDK >=1.9,<2."
     },
     {
       "id": "mcp-atlas:filesystem",
@@ -565,7 +583,7 @@
         "@modelcontextprotocol/server-filesystem@2026.7.10",
         "/data"
       ],
-      "cwd": "/home/accio_data/workgroup/lian/ToolathlonRollout",
+      "cwd": "/data/lian/Toolathlon",
       "notes": "Package versions are pinned by MCP Atlas."
     },
     {
@@ -576,10 +594,14 @@
       "env": {},
       "command": "uvx",
       "args": [
+        "--python",
+        "3.13",
+        "--with",
+        "mcp>=1.9,<2",
         "mcp-server-git==2026.7.10"
       ],
-      "cwd": "/home/accio_data/workgroup/lian/ToolathlonRollout",
-      "notes": "Package versions are pinned by MCP Atlas."
+      "cwd": "/data/lian/Toolathlon",
+      "notes": "Package versions are pinned by MCP Atlas. Runtime pinned to Python 3.13 and MCP SDK >=1.9,<2."
     },
     {
       "id": "mcp-atlas:github",
@@ -594,7 +616,7 @@
         "-y",
         "https://github.com/geobio/smitheryai-mcp-servers-github"
       ],
-      "cwd": "/home/accio_data/workgroup/lian/ToolathlonRollout",
+      "cwd": "/data/lian/Toolathlon",
       "notes": "Package versions are pinned by MCP Atlas."
     },
     {
@@ -609,7 +631,7 @@
       "args": [
         "@modelcontextprotocol/server-google-maps@0.6.2"
       ],
-      "cwd": "/home/accio_data/workgroup/lian/ToolathlonRollout",
+      "cwd": "/data/lian/Toolathlon",
       "notes": "Package versions are pinned by MCP Atlas."
     },
     {
@@ -626,7 +648,7 @@
       "args": [
         "@geobio/google-workspace-server@0.1.0"
       ],
-      "cwd": "/home/accio_data/workgroup/lian/ToolathlonRollout",
+      "cwd": "/data/lian/Toolathlon",
       "notes": "Package versions are pinned by MCP Atlas."
     },
     {
@@ -642,7 +664,7 @@
       "args": [
         "@translated/lara-mcp@0.0.11"
       ],
-      "cwd": "/home/accio_data/workgroup/lian/ToolathlonRollout",
+      "cwd": "/data/lian/Toolathlon",
       "notes": "Package versions are pinned by MCP Atlas."
     },
     {
@@ -659,7 +681,7 @@
       "args": [
         "@geobio/code_execution_server@0.2.1"
       ],
-      "cwd": "/home/accio_data/workgroup/lian/ToolathlonRollout",
+      "cwd": "/data/lian/Toolathlon",
       "notes": "Package versions are pinned by MCP Atlas."
     },
     {
@@ -672,7 +694,7 @@
       "args": [
         "mcp-server-code-runner@0.1.7"
       ],
-      "cwd": "/home/accio_data/workgroup/lian/ToolathlonRollout",
+      "cwd": "/data/lian/Toolathlon",
       "notes": "Package versions are pinned by MCP Atlas."
     },
     {
@@ -687,7 +709,7 @@
       "args": [
         "@modelcontextprotocol/server-memory@2025.8.4"
       ],
-      "cwd": "/home/accio_data/workgroup/lian/ToolathlonRollout",
+      "cwd": "/data/lian/Toolathlon",
       "notes": "Package versions are pinned by MCP Atlas."
     },
     {
@@ -700,7 +722,7 @@
       "args": [
         "metmuseum-mcp@0.9.2"
       ],
-      "cwd": "/home/accio_data/workgroup/lian/ToolathlonRollout",
+      "cwd": "/data/lian/Toolathlon",
       "notes": "Package versions are pinned by MCP Atlas."
     },
     {
@@ -715,7 +737,7 @@
         "--connectionString",
         "${MONGODB_CONNECTION_STRING}"
       ],
-      "cwd": "/home/accio_data/workgroup/lian/ToolathlonRollout",
+      "cwd": "/data/lian/Toolathlon",
       "notes": "Package versions are pinned by MCP Atlas."
     },
     {
@@ -730,7 +752,7 @@
       "args": [
         "mcp-server-nationalparks@1.0.1"
       ],
-      "cwd": "/home/accio_data/workgroup/lian/ToolathlonRollout",
+      "cwd": "/data/lian/Toolathlon",
       "notes": "Package versions are pinned by MCP Atlas."
     },
     {
@@ -745,7 +767,7 @@
       "args": [
         "@notionhq/notion-mcp-server@1.8.1"
       ],
-      "cwd": "/home/accio_data/workgroup/lian/ToolathlonRollout",
+      "cwd": "/data/lian/Toolathlon",
       "notes": "Package versions are pinned by MCP Atlas."
     },
     {
@@ -758,7 +780,7 @@
       "args": [
         "@geobio/mcp-open-library@0.1.6"
       ],
-      "cwd": "/home/accio_data/workgroup/lian/ToolathlonRollout",
+      "cwd": "/data/lian/Toolathlon",
       "notes": "Package versions are pinned by MCP Atlas."
     },
     {
@@ -769,10 +791,14 @@
       "env": {},
       "command": "uvx",
       "args": [
+        "--python",
+        "3.13",
+        "--with",
+        "mcp>=1.9,<2",
         "osm-mcp-server==0.1.1"
       ],
-      "cwd": "/home/accio_data/workgroup/lian/ToolathlonRollout",
-      "notes": "Package versions are pinned by MCP Atlas."
+      "cwd": "/data/lian/Toolathlon",
+      "notes": "Package versions are pinned by MCP Atlas. Runtime pinned to Python 3.13 and MCP SDK >=1.9,<2."
     },
     {
       "id": "mcp-atlas:oxylabs",
@@ -785,10 +811,14 @@
       },
       "command": "uvx",
       "args": [
+        "--python",
+        "3.13",
+        "--with",
+        "mcp>=1.9,<2",
         "oxylabs-mcp==0.4.1"
       ],
-      "cwd": "/home/accio_data/workgroup/lian/ToolathlonRollout",
-      "notes": "Package versions are pinned by MCP Atlas."
+      "cwd": "/data/lian/Toolathlon",
+      "notes": "Package versions are pinned by MCP Atlas. Runtime pinned to Python 3.13 and MCP SDK >=1.9,<2."
     },
     {
       "id": "mcp-atlas:pubmed",
@@ -798,14 +828,18 @@
       "env": {},
       "command": "uvx",
       "args": [
+        "--python",
+        "3.13",
+        "--with",
+        "mcp>=1.9,<2",
         "--from",
         "git+https://github.com/geobio/PubMed-MCP-Server.git",
         "python",
         "-m",
         "pubmed_server"
       ],
-      "cwd": "/home/accio_data/workgroup/lian/ToolathlonRollout",
-      "notes": "Package versions are pinned by MCP Atlas."
+      "cwd": "/data/lian/Toolathlon",
+      "notes": "Package versions are pinned by MCP Atlas. Runtime pinned to Python 3.13 and MCP SDK >=1.9,<2."
     },
     {
       "id": "mcp-atlas:slack",
@@ -822,7 +856,7 @@
         "--transport",
         "stdio"
       ],
-      "cwd": "/home/accio_data/workgroup/lian/ToolathlonRollout",
+      "cwd": "/data/lian/Toolathlon",
       "notes": "Package versions are pinned by MCP Atlas."
     },
     {
@@ -833,12 +867,16 @@
       "env": {},
       "command": "uvx",
       "args": [
+        "--python",
+        "3.13",
+        "--with",
+        "mcp>=1.9,<2",
         "mcp-server-twelve-data==0.2.5",
         "-k",
         "${TWELVE_DATA_API_KEY}"
       ],
-      "cwd": "/home/accio_data/workgroup/lian/ToolathlonRollout",
-      "notes": "Package versions are pinned by MCP Atlas."
+      "cwd": "/data/lian/Toolathlon",
+      "notes": "Package versions are pinned by MCP Atlas. Runtime pinned to Python 3.13 and MCP SDK >=1.9,<2."
     },
     {
       "id": "mcp-atlas:weather",
@@ -851,7 +889,7 @@
         "-y",
         "https://github.com/geobio/smitheryai-mcp-servers-weather"
       ],
-      "cwd": "/home/accio_data/workgroup/lian/ToolathlonRollout",
+      "cwd": "/data/lian/Toolathlon",
       "notes": "Package versions are pinned by MCP Atlas."
     },
     {
@@ -864,12 +902,16 @@
       },
       "command": "uvx",
       "args": [
+        "--python",
+        "3.13",
+        "--with",
+        "mcp>=1.9,<2",
         "--from",
         "git+https://github.com/geobio/weather-mcp-server",
         "weather-mcp-server"
       ],
-      "cwd": "/home/accio_data/workgroup/lian/ToolathlonRollout",
-      "notes": "Package versions are pinned by MCP Atlas."
+      "cwd": "/data/lian/Toolathlon",
+      "notes": "Package versions are pinned by MCP Atlas. Runtime pinned to Python 3.13 and MCP SDK >=1.9,<2."
     },
     {
       "id": "mcp-atlas:whois",
@@ -881,7 +923,7 @@
       "args": [
         "@bharathvaj/whois-mcp@1.0.1"
       ],
-      "cwd": "/home/accio_data/workgroup/lian/ToolathlonRollout",
+      "cwd": "/data/lian/Toolathlon",
       "notes": "Package versions are pinned by MCP Atlas."
     },
     {
@@ -892,12 +934,16 @@
       "env": {},
       "command": "uvx",
       "args": [
+        "--python",
+        "3.13",
+        "--with",
+        "mcp>=1.9,<2",
         "--from",
         "wikipedia-mcp==2.0.1",
         "wikipedia-mcp"
       ],
-      "cwd": "/home/accio_data/workgroup/lian/ToolathlonRollout",
-      "notes": "Package versions are pinned by MCP Atlas."
+      "cwd": "/data/lian/Toolathlon",
+      "notes": "Package versions are pinned by MCP Atlas. Runtime pinned to Python 3.13 and MCP SDK >=1.9,<2."
     },
     {
       "id": "mcpmark:notion",
@@ -912,7 +958,7 @@
         "-y",
         "@notionhq/notion-mcp-server@1.9.1"
       ],
-      "cwd": "/home/accio_data/workgroup/lian/ToolathlonRollout"
+      "cwd": "/data/lian/Toolathlon"
     },
     {
       "id": "mcpmark:filesystem",
@@ -926,7 +972,7 @@
         "@modelcontextprotocol/server-filesystem@2025.12.18",
         "${MCP_WORKSPACE}"
       ],
-      "cwd": "/home/accio_data/workgroup/lian/ToolathlonRollout"
+      "cwd": "/data/lian/Toolathlon"
     },
     {
       "id": "mcpmark:playwright",
@@ -946,7 +992,7 @@
         "--viewport-size",
         "1280,720"
       ],
-      "cwd": "/home/accio_data/workgroup/lian/ToolathlonRollout"
+      "cwd": "/data/lian/Toolathlon"
     },
     {
       "id": "mcpmark:playwright_webarena",
@@ -966,7 +1012,7 @@
         "--viewport-size",
         "1280,720"
       ],
-      "cwd": "/home/accio_data/workgroup/lian/ToolathlonRollout"
+      "cwd": "/data/lian/Toolathlon"
     },
     {
       "id": "mcpmark:postgres",
@@ -982,7 +1028,7 @@
         "postgres-mcp==0.3.0",
         "--access-mode=unrestricted"
       ],
-      "cwd": "/home/accio_data/workgroup/lian/ToolathlonRollout"
+      "cwd": "/data/lian/Toolathlon"
     },
     {
       "id": "mcpmark:insforge",
@@ -998,7 +1044,7 @@
         "-y",
         "@insforge/mcp@dev"
       ],
-      "cwd": "/home/accio_data/workgroup/lian/ToolathlonRollout",
+      "cwd": "/data/lian/Toolathlon",
       "notes": "Upstream uses @dev; pin before reproducible rollout."
     },
     {
@@ -1018,7 +1064,7 @@
         "GITHUB_PERSONAL_ACCESS_TOKEN",
         "ghcr.io/github/github-mcp-server:v0.15.0"
       ],
-      "cwd": "/home/accio_data/workgroup/lian/ToolathlonRollout"
+      "cwd": "/data/lian/Toolathlon"
     },
     {
       "id": "mcpmark:supabase",

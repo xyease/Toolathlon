@@ -7,6 +7,7 @@ import argparse
 import asyncio
 import json
 import os
+import shutil
 import sys
 from pathlib import Path
 from typing import Any
@@ -39,9 +40,16 @@ async def main_async(args: argparse.Namespace) -> int:
     token_values = json.loads(args.tokens.read_text()) if args.tokens else {}
     records = {x["id"]: x for x in manifest["servers"] if x["config_file"]}
     aliases = {x["toolathlon_name"]: x["id"] for x in records.values()}
-    requested = args.server or ([] if not args.all else list(records))
+    if args.credential_free:
+        requested = [server_id for server_id, record in records.items()
+                     if not record["required_token_fields"]]
+    else:
+        requested = args.server or ([] if not args.all else list(records))
     if not requested:
-        raise SystemExit("Provide --server (registry id or Toolathlon name), or explicitly use --all")
+        raise SystemExit(
+            "Provide --server (registry id or Toolathlon name), --credential-free, "
+            "or explicitly use --all"
+        )
     ids = [aliases.get(value, value) for value in requested]
     unknown = set(ids) - set(records)
     if unknown:
@@ -60,15 +68,31 @@ async def main_async(args: argparse.Namespace) -> int:
     if not memory.exists():
         memory.write_text('{"entities": [], "relations": []}\n')
 
+    # MCPServerManager eagerly loads every YAML in its directory. Give it only
+    # the selected, runnable configs so an empty-token scan does not resolve or
+    # warn about unrelated credential templates.
+    missing_by_id = {
+        server_id: [key for key in records[server_id]["required_token_fields"]
+                    if not str(token_values.get(key, os.getenv(key, ""))).strip()]
+        for server_id in ids
+    }
+    selected_config_dir = args.workspace / ".bench_mcp_selected_configs"
+    selected_config_dir.mkdir(parents=True, exist_ok=True)
+    for stale in selected_config_dir.glob("*.yaml"):
+        stale.unlink()
+    for server_id in ids:
+        if not missing_by_id[server_id]:
+            filename = Path(records[server_id]["config_file"]).name
+            shutil.copy2(args.config_dir / filename, selected_config_dir / filename)
+
     results = []
     manager = MCPServerManager(agent_workspace=str(args.workspace),
-        config_dir=str(args.config_dir), debug=args.debug,
+        config_dir=str(selected_config_dir), debug=args.debug,
         local_token_key_session=token_values)
     for index, server_id in enumerate(ids, 1):
         record = records[server_id]
         name = record["toolathlon_name"]
-        missing = [key for key in record["required_token_fields"]
-                   if not str(token_values.get(key, os.getenv(key, ""))).strip()]
+        missing = missing_by_id[server_id]
         if missing:
             results.append({"id": server_id, "name": name, "status": "missing_token", "missing": missing})
             continue
@@ -99,8 +123,11 @@ def main() -> None:
     parser.add_argument("--workspace", type=Path, default=ROOT / "tmp/bench_mcp_tool_list_workspace")
     parser.add_argument("--output", type=Path, default=ROOT / "artifacts/bench_mcp/tool_schemas_toolathlon.json")
     parser.add_argument("--tokens", type=Path, help="JSON matching configs/bench_mcp_tokens.example.json")
-    parser.add_argument("--server", action="append", default=[])
-    parser.add_argument("--all", action="store_true")
+    selection = parser.add_mutually_exclusive_group()
+    selection.add_argument("--server", action="append", default=[])
+    selection.add_argument("--all", action="store_true")
+    selection.add_argument("--credential-free", action="store_true",
+                           help="scan only servers with no required token fields")
     parser.add_argument("--timeout", type=float, default=60)
     parser.add_argument("--debug", action="store_true")
     raise SystemExit(asyncio.run(main_async(parser.parse_args())))

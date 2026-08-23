@@ -2,13 +2,11 @@
   "type": "stdio",
   "name": "bench__mcp-bench__NASA_Data",
   "params": {
-    "command": "uv",
+    "command": "/opt/bench_mcp/mcp-bench/mcp_servers/nasa-mcp/.venv/bin/python",
     "args": [
-      "run",
-      "python",
       "main.py"
     ],
-    "cwd": "/opt/bench_mcp/mcp-bench/nasa-mcp",
+    "cwd": "/opt/bench_mcp/mcp-bench/mcp_servers/nasa-mcp",
     "env": {
       "NASA_API_KEY": "${token.NASA_API_KEY}"
     }

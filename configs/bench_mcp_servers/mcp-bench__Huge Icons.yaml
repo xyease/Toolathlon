@@ -6,7 +6,7 @@
     "args": [
       "build/index.js"
     ],
-    "cwd": "/opt/bench_mcp/mcp-bench/hugeicons-mcp-server"
+    "cwd": "/opt/bench_mcp/mcp-bench/mcp_servers/hugeicons-mcp-server"
   },
   "client_session_timeout_seconds": 60,
   "cache_tools_list": true

@@ -40,7 +40,15 @@ def mcp_bench() -> list[dict[str, Any]]:
     result = []
     for name, cfg in configs.items():
         parts = shlex.split(cfg["cmd"])
-        cwd = (base / cfg.get("cwd", ".")).resolve()
+        # MCP-Bench stores every implementation under `mcp_servers/`, but its
+        # commands.json uses values such as `../math-mcp`. The benchmark runner
+        # explicitly rewrites that prefix back to `mcp_servers/math-mcp`; normal
+        # pathlib resolution would incorrectly point outside `mcp_servers/`.
+        raw_cwd = str(cfg.get("cwd", "."))
+        relative_cwd = raw_cwd.removeprefix("../")
+        cwd = (base / relative_cwd).resolve()
+        if not cwd.is_relative_to(base.resolve()):
+            raise ValueError(f"MCP-Bench cwd escapes mcp_servers: {raw_cwd}")
         env = {key: f"${{{key}}}" for key in cfg.get("env", [])}
         if cfg.get("transport", "stdio") == "http":
             result.append(record("mcp-bench", name, command=parts[0],
@@ -62,11 +70,14 @@ def atlas() -> list[dict[str, Any]]:
             env = env[0] if env else {}
         command, command_args = cfg["command"], list(cfg.get("args", []))
         notes = "Package versions are pinned by MCP Atlas."
-        # 0.2.0 imports mcp.server.fastmcp but omits `mcp` from package metadata.
-        # uvx otherwise creates an isolated environment where startup always fails.
-        if name == "calculator" and command == "uvx":
-            command_args = ["--with", "mcp>=1.9,<2", *command_args]
-            notes += " Added missing runtime dependency mcp>=1.9,<2."
+        # These benchmark packages predate the MCP SDK 2.x API. Resolve their
+        # otherwise-open transitive MCP dependency inside the compatible 1.x
+        # range; calculator also omits the dependency from its own metadata.
+        if command == "uvx":
+            command_args = [
+                "--python", "3.13", "--with", "mcp>=1.9,<2", *command_args,
+            ]
+            notes += " Runtime pinned to Python 3.13 and MCP SDK >=1.9,<2."
         result.append(record("mcp-atlas", name, command=command,
             args=command_args, cwd=ROOT, env=env, notes=notes))
     return result

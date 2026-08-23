@@ -2,11 +2,11 @@
   "type": "stdio",
   "name": "bench__mcp-bench__Scientific_Computing",
   "params": {
-    "command": "python",
+    "command": "/opt/bench_mcp/mcp-bench/mcp_servers/scientific_computation_mcp/.venv/bin/python",
     "args": [
       "src/server.py"
     ],
-    "cwd": "/opt/bench_mcp/mcp-bench/scientific_computation_mcp"
+    "cwd": "/opt/bench_mcp/mcp-bench/mcp_servers/scientific_computation_mcp"
   },
   "client_session_timeout_seconds": 60,
   "cache_tools_list": true

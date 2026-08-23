@@ -2,11 +2,11 @@
   "type": "stdio",
   "name": "bench__mcp-bench__Movie_Recommender",
   "params": {
-    "command": "python",
+    "command": "/workspace/.venv/bin/python",
     "args": [
       "server.py"
     ],
-    "cwd": "/opt/bench_mcp/mcp-bench/movie-recommender-mcp/movie-reccomender-mcp"
+    "cwd": "/opt/bench_mcp/mcp-bench/mcp_servers/movie-recommender-mcp/movie-reccomender-mcp"
   },
   "client_session_timeout_seconds": 60,
   "cache_tools_list": true

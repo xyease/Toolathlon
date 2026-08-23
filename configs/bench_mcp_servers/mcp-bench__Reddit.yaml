@@ -2,14 +2,12 @@
   "type": "stdio",
   "name": "bench__mcp-bench__Reddit",
   "params": {
-    "command": "uv",
+    "command": "/workspace/.venv/bin/python",
     "args": [
-      "run",
-      "python",
       "-m",
       "mcp_reddit.reddit_fetcher"
     ],
-    "cwd": "/opt/bench_mcp/mcp-bench/mcp-reddit"
+    "cwd": "/opt/bench_mcp/mcp-bench/mcp_servers/mcp-reddit"
   },
   "client_session_timeout_seconds": 60,
   "cache_tools_list": true
